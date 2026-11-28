@@ -1,0 +1,23 @@
+{
+  "cliente": "La Guajira Food",
+  "productos": [
+    {
+      "nombre": "Taya",
+      "alias": []
+    },
+    {
+      "nombre": "Pia",
+      "alias": []
+    },
+    {
+      "nombre": "Waya",
+      "alias": [
+        "cachapa con cochino frito"
+      ]
+    },
+    {
+      "nombre": "Tequeños",
+      "alias": []
+    }
+  ]
+}

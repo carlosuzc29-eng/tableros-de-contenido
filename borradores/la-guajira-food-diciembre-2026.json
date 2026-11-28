@@ -18,7 +18,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryj6",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -48,7 +47,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryj7",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Taya",
@@ -78,7 +76,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryj8",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -108,7 +105,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryj9",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -138,7 +134,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryja",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Pia",
@@ -158,6 +153,35 @@
       }
     },
     {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "11/12",
+      "titulo": "Bucle provocativo elaboración",
+      "guionLabel": "Guion / texto",
+      "guion": "Bucle que muestra la elaboración artesanal de la cachapa, sin textos ni voz en off, con sonido ASMR real.\n\nGUION AUDIOVISUAL\n\n0–2 s · Masa de maíz cayendo sobre la plancha.\n2–4 s · Movimiento circular extendiendo la masa.\n4–6 s · Volteado de la cachapa dorada.\n6–8 s · Colocación del queso de mano.\n8–10 s · Cachapa terminada en primerísimo plano.\n10–12 s · Transición imperceptible hacia el inicio.",
+      "copy": "Maíz molido a diario, el punto justo de cocción y queso de mano.\n\nHay procesos que provocan tanto como el resultado. 🌽\n\nLo que para muchos es tradición, para nosotros es especialidad.",
+      "hashtags": "",
+      "referencias": [],
+      "clickupId": "17tjyy3ryjb",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "cachapa 1: se prepara en cámara y luego se usa para las fotos fijas",
+          "porDefinir": true
+        }
+      ],
+      "id": "c6",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "9519d0535c65b1bd10a69e46f90a136482a75fdd",
+        "copy": "6c0bc0ea5efc9e7d361ff65cb677e432c3c85ee2",
+        "version": 1
+      }
+    },
+    {
       "formato": "Historia",
       "pilar": "",
       "fechaPublicacion": "13/12",
@@ -168,7 +192,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjc",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Tequeños",
@@ -177,13 +200,42 @@
           "porDefinir": false
         }
       ],
-      "id": "c6",
+      "id": "c7",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
       "_sync": {
         "guion": "e55c53cdeaf673b61d83bc5bdc410836bee26884",
         "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
+    },
+    {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "15/12",
+      "titulo": "En efecto, era hambre",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION AUDIOVISUAL\n\nEscena 1 · 0–3 s\nVisual: empaque cerrado de La Guajira.\nTexto en pantalla: Yo pensando que necesitaba resolver mi vida.\n\nEscena 2 · 3–5 s\nVisual: una mano abre el empaque. Pausa dramática en la música.\n\nEscena 3 · 5–10 s\nVisual: cachapa en primerísimo plano, mostrando su textura y el queso de mano.\nTexto en pantalla: En efecto, era hambre.\nCTA: Resuelve en nuestro menú en línea.",
+      "copy": "A veces la solución es mucho más sencilla de lo que pensamos. 🤭\n\nPide tu Guajira favorita en nuestro menú en línea y resuelve lo verdaderamente importante: el antojo.",
+      "hashtags": "",
+      "referencias": [],
+      "clickupId": "17tjyy3ryjd",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "cachapa 2: recién hecha, dentro del empaque (se graba antes que Niño Jesús)",
+          "porDefinir": true
+        }
+      ],
+      "id": "c8",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "ec8a98a8ec0f3e71ecaf309f52fdea9cff3fcd86",
+        "copy": "588afd63a691e6e2b871657b0f53087332f50f98",
         "version": 1
       }
     },
@@ -198,7 +250,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryje",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Waya",
@@ -207,7 +258,7 @@
           "porDefinir": false
         }
       ],
-      "id": "c7",
+      "id": "c9",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -228,7 +279,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjf",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -243,7 +293,7 @@
           "porDefinir": false
         }
       ],
-      "id": "c8",
+      "id": "c10",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -264,7 +314,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjg",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -279,7 +328,7 @@
           "porDefinir": false
         }
       ],
-      "id": "c9",
+      "id": "c11",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -300,7 +349,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjh",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -321,7 +369,7 @@
           "porDefinir": false
         }
       ],
-      "id": "c10",
+      "id": "c12",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -342,9 +390,8 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjj",
-      "canal": "Orgánico",
       "insumos": [],
-      "id": "c11",
+      "id": "c13",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -365,7 +412,6 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjk",
-      "canal": "Orgánico",
       "insumos": [
         {
           "producto": "Cachapa de queso de mano",
@@ -374,7 +420,7 @@
           "porDefinir": true
         }
       ],
-      "id": "c12",
+      "id": "c14",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -395,9 +441,8 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjm",
-      "canal": "Orgánico",
       "insumos": [],
-      "id": "c13",
+      "id": "c15",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
@@ -418,75 +463,14 @@
       "hashtags": "",
       "referencias": [],
       "clickupId": "17tjyy3ryjn",
-      "canal": "Orgánico",
       "insumos": [],
-      "id": "c14",
+      "id": "c16",
       "estado": "pendiente",
       "version": 1,
       "comentario": "",
       "_sync": {
         "guion": "091bc621249e092577eaa81d960fb060f57d123d",
         "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-        "version": 1
-      }
-    },
-    {
-      "formato": "Reel",
-      "pilar": "",
-      "fechaPublicacion": "11/12",
-      "titulo": "Bucle provocativo elaboración",
-      "guionLabel": "Guion / texto",
-      "guion": "Bucle que muestra la elaboración artesanal de la cachapa, sin textos ni voz en off, con sonido ASMR real.\n\nGUION AUDIOVISUAL\n\n0–2 s · Masa de maíz cayendo sobre la plancha.\n2–4 s · Movimiento circular extendiendo la masa.\n4–6 s · Volteado de la cachapa dorada.\n6–8 s · Colocación del queso de mano.\n8–10 s · Cachapa terminada en primerísimo plano.\n10–12 s · Transición imperceptible hacia el inicio.",
-      "copy": "Maíz molido a diario, el punto justo de cocción y queso de mano.\n\nHay procesos que provocan tanto como el resultado. 🌽\n\nLo que para muchos es tradición, para nosotros es especialidad.",
-      "hashtags": "",
-      "referencias": [],
-      "clickupId": "17tjyy3ryjb",
-      "canal": "Ads",
-      "insumos": [
-        {
-          "producto": "Cachapa de queso de mano",
-          "cantidad": 1,
-          "uso": "cachapa 1: se prepara en cámara y luego se usa para las fotos fijas",
-          "porDefinir": true
-        }
-      ],
-      "id": "c15",
-      "estado": "pendiente",
-      "version": 1,
-      "comentario": "",
-      "_sync": {
-        "guion": "9519d0535c65b1bd10a69e46f90a136482a75fdd",
-        "copy": "6c0bc0ea5efc9e7d361ff65cb677e432c3c85ee2",
-        "version": 1
-      }
-    },
-    {
-      "formato": "Reel",
-      "pilar": "",
-      "fechaPublicacion": "15/12",
-      "titulo": "En efecto, era hambre",
-      "guionLabel": "Guion / texto",
-      "guion": "GUION AUDIOVISUAL\n\nEscena 1 · 0–3 s\nVisual: empaque cerrado de La Guajira.\nTexto en pantalla: Yo pensando que necesitaba resolver mi vida.\n\nEscena 2 · 3–5 s\nVisual: una mano abre el empaque. Pausa dramática en la música.\n\nEscena 3 · 5–10 s\nVisual: cachapa en primerísimo plano, mostrando su textura y el queso de mano.\nTexto en pantalla: En efecto, era hambre.\nCTA: Resuelve en nuestro menú en línea.",
-      "copy": "A veces la solución es mucho más sencilla de lo que pensamos. 🤭\n\nPide tu Guajira favorita en nuestro menú en línea y resuelve lo verdaderamente importante: el antojo.",
-      "hashtags": "",
-      "referencias": [],
-      "clickupId": "17tjyy3ryjd",
-      "canal": "Ads",
-      "insumos": [
-        {
-          "producto": "Cachapa de queso de mano",
-          "cantidad": 1,
-          "uso": "cachapa 2: recién hecha, dentro del empaque (se graba antes que Niño Jesús)",
-          "porDefinir": true
-        }
-      ],
-      "id": "c16",
-      "estado": "pendiente",
-      "version": 1,
-      "comentario": "",
-      "_sync": {
-        "guion": "ec8a98a8ec0f3e71ecaf309f52fdea9cff3fcd86",
-        "copy": "588afd63a691e6e2b871657b0f53087332f50f98",
         "version": 1
       }
     }
@@ -501,12 +485,12 @@
           "c1",
           "c3",
           "c4",
-          "c8",
-          "c9",
           "c10",
+          "c11",
           "c12",
-          "c15",
-          "c16"
+          "c14",
+          "c6",
+          "c8"
         ],
         "nota": "Cachapa 1: se prepara en cámara y sirve para todas las fotos fijas. Cachapa 2: recién hecha para los dos videos del empaque. Confírmanos qué cachapa del menú es; si es la Taya, se puede reutilizar.",
         "porDefinir": true
@@ -536,9 +520,9 @@
         "cantidad": 1,
         "unidad": "unidad",
         "contenidos": [
-          "c7",
           "c9",
-          "c10"
+          "c11",
+          "c12"
         ],
         "nota": "La misma sirve para su historia, la encuesta y el Wrapped",
         "porDefinir": false
@@ -548,9 +532,9 @@
         "cantidad": 1,
         "unidad": "porción",
         "contenidos": [
-          "c6",
-          "c8",
-          "c10"
+          "c7",
+          "c10",
+          "c12"
         ],
         "nota": "Una sola porción: primero las fotos (historia y Wrapped) y luego va al empaque de Niño Jesús",
         "porDefinir": false
@@ -588,8 +572,8 @@
       {
         "titulo": "Bloque 1 · Plancha",
         "contenidos": [
-          "c15",
-          "c13"
+          "c6",
+          "c15"
         ],
         "nota": "Se prepara la cachapa 1 en cámara con la masa recién molida. Grabamos el sonido real."
       },
@@ -599,28 +583,28 @@
           "c1",
           "c3",
           "c4",
-          "c12",
+          "c14",
           "c2",
           "c5",
-          "c7",
           "c9",
-          "c10"
+          "c11",
+          "c12"
         ],
         "nota": "Primero la cachapa 1, luego Taya, Pia (se abre al final) y Waya."
       },
       {
         "titulo": "Bloque 3 · Fritos",
         "contenidos": [
-          "c6",
-          "c10"
+          "c7",
+          "c12"
         ],
         "nota": "Freír la porción de tequeños justo antes de las fotos; se guarda para el bloque 4."
       },
       {
         "titulo": "Bloque 4 · Empaque",
         "contenidos": [
-          "c16",
-          "c8"
+          "c8",
+          "c10"
         ],
         "nota": "Cachapa 2 recién hecha. Primero En efecto, era hambre; después se agregan los tequeños y la cinta para Niño Jesús."
       }

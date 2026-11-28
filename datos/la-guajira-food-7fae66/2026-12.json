@@ -21,7 +21,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "foto de portada y macro del doradito (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         }
       ],
@@ -69,7 +69,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "foto de cachapa (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         }
       ],
@@ -93,7 +93,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "foto real dentro de la burbuja (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         }
       ],
@@ -189,13 +189,13 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "dentro del empaque con cinta para la revelación",
+          "uso": "cachapa 2: la misma de En efecto, era hambre, ahora con la cinta",
           "porDefinir": true
         },
         {
           "producto": "Tequeños",
           "cantidad": 1,
-          "uso": "porción dentro del empaque",
+          "uso": "la misma porción de las fotos, dentro del empaque",
           "porDefinir": false
         }
       ],
@@ -219,7 +219,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "foto 1 de la encuesta (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         },
         {
@@ -249,13 +249,13 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "slides 02 y 06 (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         },
         {
           "producto": "Tequeños",
           "cantidad": 1,
-          "uso": "slide 04 (la misma porción de ¿Pedimos tequeños?)",
+          "uso": "slide 04: la misma porción de ¿Pedimos tequeños?",
           "porDefinir": false
         },
         {
@@ -302,7 +302,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "protagonista del diseño (misma cachapa de la sesión de fotos)",
+          "uso": "cachapa 1: la misma que se prepara en el Bucle",
           "porDefinir": true
         }
       ],
@@ -360,7 +360,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "se prepara en cámara en la plancha",
+          "uso": "cachapa 1: se prepara en cámara y luego se usa para las fotos fijas",
           "porDefinir": true
         }
       ],
@@ -384,7 +384,7 @@
         {
           "producto": "Cachapa de queso de mano",
           "cantidad": 1,
-          "uso": "dentro del empaque para el primerísimo plano",
+          "uso": "cachapa 2: recién hecha, dentro del empaque (se graba antes que Niño Jesús)",
           "porDefinir": true
         }
       ],
@@ -398,7 +398,7 @@
     "productos": [
       {
         "producto": "Cachapa de queso de mano",
-        "cantidad": 4,
+        "cantidad": 2,
         "unidad": "unidades",
         "contenidos": [
           "c1",
@@ -411,7 +411,7 @@
           "c15",
           "c16"
         ],
-        "nota": "1 para toda la sesión de fotos fijas, 1 que se prepara en cámara, 1 para el empaque con cinta y 1 para el empaque cerrado. Confírmanos qué cachapa del menú es.",
+        "nota": "Cachapa 1: se prepara en cámara y sirve para todas las fotos fijas. Cachapa 2: recién hecha para los dos videos del empaque. Confírmanos qué cachapa del menú es; si es la Taya, se puede reutilizar.",
         "porDefinir": true
       },
       {
@@ -448,14 +448,14 @@
       },
       {
         "producto": "Tequeños",
-        "cantidad": 2,
-        "unidad": "porciones",
+        "cantidad": 1,
+        "unidad": "porción",
         "contenidos": [
           "c6",
           "c8",
           "c10"
         ],
-        "nota": "1 para las fotos (historia y Wrapped) y 1 para el empaque con cinta",
+        "nota": "Una sola porción: primero las fotos (historia y Wrapped) y luego va al empaque de Niño Jesús",
         "porDefinir": false
       }
     ],
@@ -479,8 +479,8 @@
         "nota": "Limpia y caliente, para grabar la preparación"
       },
       {
-        "nombre": "Empaques de delivery de La Guajira",
-        "nota": "2 empaques"
+        "nombre": "Empaque de delivery de La Guajira",
+        "nota": "1 empaque: primero cerrado (En efecto, era hambre) y luego con la cinta (Niño Jesús)"
       },
       {
         "nombre": "Cinta de regalo",
@@ -494,22 +494,22 @@
           "c15",
           "c13"
         ],
-        "nota": "Plancha caliente y masa recién molida. Grabamos el sonido real de la cocción."
+        "nota": "Se prepara la cachapa 1 en cámara con la masa recién molida. Grabamos el sonido real."
       },
       {
         "titulo": "Bloque 2 · Fotos de producto",
         "contenidos": [
           "c1",
-          "c2",
           "c3",
           "c4",
+          "c12",
+          "c2",
           "c5",
           "c7",
           "c9",
-          "c10",
-          "c12"
+          "c10"
         ],
-        "nota": "Cachapas recién hechas; la Pia se abre al final."
+        "nota": "Primero la cachapa 1, luego Taya, Pia (se abre al final) y Waya."
       },
       {
         "titulo": "Bloque 3 · Fritos",
@@ -517,15 +517,15 @@
           "c6",
           "c10"
         ],
-        "nota": "Freír los tequeños justo antes de cada toma."
+        "nota": "Freír la porción de tequeños justo antes de las fotos; se guarda para el bloque 4."
       },
       {
         "titulo": "Bloque 4 · Empaque",
         "contenidos": [
-          "c8",
-          "c16"
+          "c16",
+          "c8"
         ],
-        "nota": "Empacar justo antes de grabar, con la cachapa caliente."
+        "nota": "Cachapa 2 recién hecha. Primero En efecto, era hambre; después se agregan los tequeños y la cinta para Niño Jesús."
       }
     ]
   },
@@ -538,5 +538,5 @@
     "revisadoPor": "",
     "fecha": ""
   },
-  "resetAt": 1795879163547
+  "resetAt": 1795879598765
 }

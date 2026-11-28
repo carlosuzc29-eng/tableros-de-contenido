@@ -26,7 +26,16 @@
           "uso": "foto de portada y macro del doradito (misma cachapa de la sesión de fotos)",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c1",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "a8aafff111efbbd003da4e1baff96cc114bea29b",
+        "copy": "1334f583a9e51652eca4b9c5e1d171ffd5522ae5",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -47,7 +56,16 @@
           "uso": "foto protagonista",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c2",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "6a03bf59beda4f106f52bcf64bc28977ea416f65",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -68,7 +86,16 @@
           "uso": "foto de cachapa (misma cachapa de la sesión de fotos)",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c3",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "e2a75cb6975c1c49f2d41f0a6e99fb6df190657d",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Post",
@@ -89,7 +116,16 @@
           "uso": "foto real dentro de la burbuja (misma cachapa de la sesión de fotos)",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c4",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "a03c21a1d7b7de83c0175b650d9a52228b7c50ce",
+        "copy": "a5053c67fbfa6614840a89bee90bee4e52d3bae2",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -110,7 +146,16 @@
           "uso": "abierta para mostrar el interior",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c5",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "d25407fc3d5ca29fa1bbfdf3677bf9dac57edd18",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -131,7 +176,16 @@
           "uso": "porción, uno abierto mostrando el queso",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c6",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "e55c53cdeaf673b61d83bc5bdc410836bee26884",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -152,7 +206,16 @@
           "uso": "macro del cochino frito y el queso de mano",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c7",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "58789d35f4e9d63763cc0b66c8352542e60bf9d5",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -179,7 +242,16 @@
           "uso": "porción dentro del empaque",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c8",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "a7ad8183d2c48bcbf1df7e5234df04f4971b4d22",
+        "copy": "fe8719884d645c25deac4c9a81963e6955804f20",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -206,7 +278,16 @@
           "uso": "foto 2 de la encuesta (la misma Waya de su historia)",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c9",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "64a2d977c5194b8699a02443096689aa371b9bd7",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Carrusel",
@@ -239,7 +320,16 @@
           "uso": "slide 05 (la misma Waya de su historia)",
           "porDefinir": false
         }
-      ]
+      ],
+      "id": "c10",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "5dec1de88df6fb24ca37078c8c42dac237c0899f",
+        "copy": "52f4c29cb221d5a1534a937fcd82e86299edebcb",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -253,7 +343,16 @@
       "referencias": [],
       "clickupId": "17tjyy3ryjj",
       "canal": "Orgánico",
-      "insumos": []
+      "insumos": [],
+      "id": "c11",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "7ffd7b83fcce99977e9de5f96ec453fa9463d97e",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Post",
@@ -274,7 +373,16 @@
           "uso": "protagonista del diseño (misma cachapa de la sesión de fotos)",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c12",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "db6f20b9535cf9ca8798ad372ec3262f0205023f",
+        "copy": "1a7aceb6577d9e1e6c430c3d2251c6ef03631f9d",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -288,7 +396,16 @@
       "referencias": [],
       "clickupId": "17tjyy3ryjm",
       "canal": "Orgánico",
-      "insumos": []
+      "insumos": [],
+      "id": "c13",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "f97a3926f07ba6f27bbd9f7b9c64c666cdddcf44",
+        "copy": "b6b1e0f3555000de0706243ba6a6702be514a8d1",
+        "version": 1
+      }
     },
     {
       "formato": "Historia",
@@ -302,7 +419,16 @@
       "referencias": [],
       "clickupId": "17tjyy3ryjn",
       "canal": "Orgánico",
-      "insumos": []
+      "insumos": [],
+      "id": "c14",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "091bc621249e092577eaa81d960fb060f57d123d",
+        "copy": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -323,7 +449,16 @@
           "uso": "se prepara en cámara en la plancha",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c15",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "9519d0535c65b1bd10a69e46f90a136482a75fdd",
+        "copy": "6c0bc0ea5efc9e7d361ff65cb677e432c3c85ee2",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -344,7 +479,16 @@
           "uso": "dentro del empaque para el primerísimo plano",
           "porDefinir": true
         }
-      ]
+      ],
+      "id": "c16",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "ec8a98a8ec0f3e71ecaf309f52fdea9cff3fcd86",
+        "copy": "588afd63a691e6e2b871657b0f53087332f50f98",
+        "version": 1
+      }
     }
   ],
   "insumosPauta": {
@@ -481,5 +625,16 @@
         "nota": "Empacar justo antes de grabar, con la cachapa caliente."
       }
     ]
-  }
+  },
+  "archivo": "la-guajira-food-7fae66.html",
+  "url": "https://carlosuzc29-eng.github.io/tableros-de-contenido/la-guajira-food-7fae66.html",
+  "firebase": {
+    "apiKey": "AIzaSyAsH9TxW0ld2aNQejJw6xxZW7fpZiw212Q",
+    "projectId": "nexo-tableros-app"
+  },
+  "revision": {
+    "revisadoPor": "",
+    "fecha": ""
+  },
+  "resetAt": 1795879163547
 }

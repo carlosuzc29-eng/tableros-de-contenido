@@ -1,0 +1,542 @@
+{
+  "id": "la-guajira-food-2026-diciembre-f7b71667",
+  "cliente": "La Guajira Food",
+  "cuenta": "laguajirafood",
+  "mes": "Diciembre",
+  "anio": 2026,
+  "intro": "",
+  "contenidos": [
+    {
+      "formato": "Carrusel",
+      "pilar": "",
+      "fechaPublicacion": "01/12",
+      "titulo": "Hay gustos que no cambian",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION (SLIDES)\n\nSlide 01 · Portada: Hay gustos que no cambian. → Fotografía protagonista de una cachapa.\n\nSlide 02: El sabor del maíz de verdad. → Fotografía macro del maíz fresco.\n\nSlide 03: La suavidad del queso de mano. → Detalle de la textura del queso.\n\nSlide 04: Ese doradito que hace que todo valga la pena. → Macro de la superficie de la cachapa.\n\nSlide 05 · Cierre: Lo bueno no tiene temporada. → Logo LA GUAJIRA.",
+      "copy": "Hay cosas que no dependen del mes, del calendario ni de la temporada.\n\nEl sabor del maíz, la suavidad del queso de mano y ese doradito que tanto provoca.\n\nLo bueno no tiene temporada. 🌽\n\nLo que para muchos es tradición, para nosotros es especialidad.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "foto de portada y macro del doradito (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        }
+      ],
+      "id": "c1",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "03/12",
+      "titulo": "Taya — Mucho queso. Cero quejas.",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION (TEXTO EN PANTALLA)\nMucho queso. Cero quejas.\n[Fotografía protagonista de la Taya]\nTAYA\nMasa 100% de maíz tierno, 250 g de queso de mano, topping de queso rallado tipo Parma y crema de leche.\nBotón/sticker: Pide tu Taya",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Taya",
+          "cantidad": 1,
+          "uso": "foto protagonista",
+          "porDefinir": false
+        }
+      ],
+      "id": "c2",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "06/12",
+      "titulo": "Modo no molestar",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO EN PANTALLA)\nModo no molestar.\n[Fotografía de cachapa]\nExcepto si eres el delivery.\nESPACIO PARA BOTÓN DE ENLACE",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "foto de cachapa (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        }
+      ],
+      "id": "c3",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Post",
+      "pilar": "",
+      "fechaPublicacion": "08/12",
+      "titulo": "No dañemos un momento tan bonito",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION (BURBUJAS)\n— Te quiero.\n— Yo te quiero más.\n— ¿Más que a esto? [fotografía real de cachapa del menú de La Guajira]\n— No dañemos un momento tan bonito.",
+      "copy": "Hay preguntas que es mejor no hacer. 🤭\n\nY compararse con una cachapa de La Guajira es una de ellas.\n\nEnvíale esto a esa persona que ya conoce tus prioridades.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "foto real dentro de la burbuja (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        }
+      ],
+      "id": "c4",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "10/12",
+      "titulo": "Pia — El jamón tiene lo suyo",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO EN PANTALLA)\nEl jamón tiene lo suyo.\n[Fotografía del interior de la Pia]\nPIA\nMasa 100% de maíz tierno, 250 g de queso de mano, 70 g de jamón, topping de queso rallado tipo Parma y crema de leche.\nBotón/sticker: Pide tu Pia",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Pia",
+          "cantidad": 1,
+          "uso": "abierta para mostrar el interior",
+          "porDefinir": false
+        }
+      ],
+      "id": "c5",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "13/12",
+      "titulo": "¿Pedimos tequeños?",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION (TEXTO EN PANTALLA)\n¿Pedimos tequeños?\n[Varios tequeños, uno abierto mostrando el queso]\nPregunta retórica, por cierto.\nSticker para el enlace",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Tequeños",
+          "cantidad": 1,
+          "uso": "porción, uno abierto mostrando el queso",
+          "porDefinir": false
+        }
+      ],
+      "id": "c6",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "17/12",
+      "titulo": "Waya — El verdadero crunch",
+      "guionLabel": "Guion / texto",
+      "guion": "TEXTO EN PANTALLA)\nEl verdadero crunch.\n[Fotografía macro del cochino frito y el queso de mano]\nWAYA\nEl contraste entre el maíz, la suavidad del queso de mano y el crujiente del cochino frito.\nSTICKER DE ENLACE",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Waya",
+          "cantidad": 1,
+          "uso": "macro del cochino frito y el queso de mano",
+          "porDefinir": false
+        }
+      ],
+      "id": "c7",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "18/12",
+      "titulo": "Querido Niño Jesús",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION AUDIOVISUAL\nVisual: empaque cerrado de La Guajira con una cinta de regalo.\nTexto en pantalla: Querido Niño Jesús, soy talla…\n\nEscena 2 · 3–8 s\nVisual: apertura del empaque y revelación de una cachapa de queso de mano acompañada de tequeños.\nTexto en pantalla: Cachapa de queso de mano y tequeños.",
+      "copy": "Para que después no digan que somos difíciles de regalar. 🎁\n\nEnvíale esta indirecta a quien todavía no sabe qué regalarte.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "dentro del empaque con cinta para la revelación",
+          "porDefinir": true
+        },
+        {
+          "producto": "Tequeños",
+          "cantidad": 1,
+          "uso": "porción dentro del empaque",
+          "porDefinir": false
+        }
+      ],
+      "id": "c8",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "20/12",
+      "titulo": "Dilema gastronómico",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO EN PANTALLA)\nTienes derecho a una sola.\nAunque nadie te está vigilando.\n[Foto 1] Queso de mano\n[Foto 2] Cochino frito\n¿Cuál eliges?\nEspacio para encuesta de instagram",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "foto 1 de la encuesta (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        },
+        {
+          "producto": "Waya",
+          "cantidad": 1,
+          "uso": "foto 2 de la encuesta (la misma Waya de su historia)",
+          "porDefinir": false
+        }
+      ],
+      "id": "c9",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Carrusel",
+      "pilar": "",
+      "fechaPublicacion": "22/12",
+      "titulo": "La Guajira Wrapped 2026",
+      "guionLabel": "Guion / texto",
+      "guion": "IDEA\nCarrusel de 7 slides que parodia Spotify Wrapped adaptado a los hábitos gastronómicos de quienes piden La Guajira durante 2026.\n(SLIDES)\n\nSlide 01: LA GUAJIRA WRAPPED — Tu año en antojos.\n\nSlide 02: Tu género favorito del año: El maíz. [foto de cachapa]\n\nSlide 03: Tu artista más escuchado: Queso de mano. [foto de queso de mano]\n\nSlide 04: Tu frase más repetida: ¿Pedimos unos tequeños también? [foto de tequeños]\n\nSlide 05: Tu colaboración favorita: Queso de mano ft. Cochino frito. [foto de cachapa con cochino frito]\n\nSlide 06: Tu personalidad gastronómica: El que no comparte. Y tampoco se arrepiente.\n\nSlide 07 · Cierre: Nos vemos en tu próximo antojo. 2027 — LA GUAJIRA",
+      "copy": "Tu 2026 tuvo un poco de todo, pero estamos bastante seguros de que también tuvo mucho maíz, queso de mano y unos cuantos tequeños. 👀\n\nEste es nuestro La Guajira Wrapped 2026.\n\n¿Con cuál slide te identificas más?",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "slides 02 y 06 (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        },
+        {
+          "producto": "Tequeños",
+          "cantidad": 1,
+          "uso": "slide 04 (la misma porción de ¿Pedimos tequeños?)",
+          "porDefinir": false
+        },
+        {
+          "producto": "Waya",
+          "cantidad": 1,
+          "uso": "slide 05 (la misma Waya de su historia)",
+          "porDefinir": false
+        }
+      ],
+      "id": "c10",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "24/12",
+      "titulo": "Feliz Navidad",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO EN PANTALLA)\nQue esta noche sobren los motivos para compartir.\n¡Feliz Navidad!\nCon cariño, de parte de todo el equipo de La Guajira.",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [],
+      "id": "c11",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Post",
+      "pilar": "",
+      "fechaPublicacion": "27/12",
+      "titulo": "Este 2027 estoy disponible emocionalmente",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO DEL DISEÑO)\nEste 2027 estoy disponible emocionalmente.\n[Cachapa como protagonista]\nPara cualquier plan que incluya una cachapa.",
+      "copy": "Este 2027 decidimos abrirle el corazón… pero solo a los planes que incluyan una buena cachapa. 🤭🌽\n\nPrioridades claras desde ya.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "protagonista del diseño (misma cachapa de la sesión de fotos)",
+          "porDefinir": true
+        }
+      ],
+      "id": "c12",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "29/12",
+      "titulo": "Gracias por seguir aquí",
+      "guionLabel": "Guion / texto",
+      "guion": "IDEA\nReel 9:16 de 20–25 segundos de agradecimiento y cierre de año: reconoce los cambios de La Guajira en 2026 y agradece a quienes siguieron eligiendo la marca.\n\nGUION AUDIOVISUAL\nVOZ EN OFF\nEste año cambiamos.\nCambiamos, vivimos nuevas etapas y seguimos aprendiendo en el camino.\nPero entre tantas cosas, hubo algo que se mantuvo: ustedes.\nGracias a quienes nos eligieron por primera vez, a quienes nos recomendaron y a quienes siguieron aquí con nosotros.\nGracias por ser parte de nuestro 2026.\nNos vemos en 2027.",
+      "copy": "2026 fue un año de cambios, aprendizajes y nuevas etapas para La Guajira.\n\nY entre todo lo que cambió, hubo algo que hizo que este camino valiera la pena: ustedes siguieron aquí.\n\nGracias por cada pedido, cada recomendación y cada vez que nos hicieron parte de sus momentos.\n\nGracias por crecer junto a nosotros. 💛\n\nNos vemos en 2027.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [],
+      "id": "c13",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Historia",
+      "pilar": "",
+      "fechaPublicacion": "31/12",
+      "titulo": "Feliz Año Nuevo",
+      "guionLabel": "Guion / texto",
+      "guion": "(TEXTO EN PANTALLA)\nPOR TODO LO COMPARTIDO\nGracias, 2026.\nQue nunca nos falte el gusto por lo nuestro.\n¡Feliz Año Nuevo!\nLA GUAJIRA",
+      "copy": "",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Orgánico",
+      "insumos": [],
+      "id": "c14",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "11/12",
+      "titulo": "Bucle provocativo elaboración",
+      "guionLabel": "Guion / texto",
+      "guion": "Bucle que muestra la elaboración artesanal de la cachapa, sin textos ni voz en off, con sonido ASMR real.\n\nGUION AUDIOVISUAL\n\n0–2 s · Masa de maíz cayendo sobre la plancha.\n2–4 s · Movimiento circular extendiendo la masa.\n4–6 s · Volteado de la cachapa dorada.\n6–8 s · Colocación del queso de mano.\n8–10 s · Cachapa terminada en primerísimo plano.\n10–12 s · Transición imperceptible hacia el inicio.",
+      "copy": "Maíz molido a diario, el punto justo de cocción y queso de mano.\n\nHay procesos que provocan tanto como el resultado. 🌽\n\nLo que para muchos es tradición, para nosotros es especialidad.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Ads",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "se prepara en cámara en la plancha",
+          "porDefinir": true
+        }
+      ],
+      "id": "c15",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    },
+    {
+      "formato": "Reel",
+      "pilar": "",
+      "fechaPublicacion": "15/12",
+      "titulo": "En efecto, era hambre",
+      "guionLabel": "Guion / texto",
+      "guion": "GUION AUDIOVISUAL\n\nEscena 1 · 0–3 s\nVisual: empaque cerrado de La Guajira.\nTexto en pantalla: Yo pensando que necesitaba resolver mi vida.\n\nEscena 2 · 3–5 s\nVisual: una mano abre el empaque. Pausa dramática en la música.\n\nEscena 3 · 5–10 s\nVisual: cachapa en primerísimo plano, mostrando su textura y el queso de mano.\nTexto en pantalla: En efecto, era hambre.\nCTA: Resuelve en nuestro menú en línea.",
+      "copy": "A veces la solución es mucho más sencilla de lo que pensamos. 🤭\n\nPide tu Guajira favorita en nuestro menú en línea y resuelve lo verdaderamente importante: el antojo.",
+      "hashtags": "",
+      "referencias": [],
+      "canal": "Ads",
+      "insumos": [
+        {
+          "producto": "Cachapa de queso de mano",
+          "cantidad": 1,
+          "uso": "dentro del empaque para el primerísimo plano",
+          "porDefinir": true
+        }
+      ],
+      "id": "c16",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": ""
+    }
+  ],
+  "insumosPauta": {
+    "productos": [
+      {
+        "producto": "Cachapa de queso de mano",
+        "cantidad": 4,
+        "unidad": "unidades",
+        "contenidos": [
+          "c1",
+          "c3",
+          "c4",
+          "c8",
+          "c9",
+          "c10",
+          "c12",
+          "c15",
+          "c16"
+        ],
+        "nota": "1 para toda la sesión de fotos fijas, 1 que se prepara en cámara, 1 para el empaque con cinta y 1 para el empaque cerrado. Confírmanos qué cachapa del menú es.",
+        "porDefinir": true
+      },
+      {
+        "producto": "Taya",
+        "cantidad": 1,
+        "unidad": "unidad",
+        "contenidos": [
+          "c2"
+        ],
+        "nota": "Con su topping de queso rallado y crema de leche",
+        "porDefinir": false
+      },
+      {
+        "producto": "Pia",
+        "cantidad": 1,
+        "unidad": "unidad",
+        "contenidos": [
+          "c5"
+        ],
+        "nota": "Se abre para mostrar el jamón y el queso",
+        "porDefinir": false
+      },
+      {
+        "producto": "Waya",
+        "cantidad": 1,
+        "unidad": "unidad",
+        "contenidos": [
+          "c7",
+          "c9",
+          "c10"
+        ],
+        "nota": "La misma sirve para su historia, la encuesta y el Wrapped",
+        "porDefinir": false
+      },
+      {
+        "producto": "Tequeños",
+        "cantidad": 2,
+        "unidad": "porciones",
+        "contenidos": [
+          "c6",
+          "c8",
+          "c10"
+        ],
+        "nota": "1 para las fotos (historia y Wrapped) y 1 para el empaque con cinta",
+        "porDefinir": false
+      }
+    ],
+    "ingredientes": [
+      {
+        "nombre": "Masa de maíz recién molida",
+        "nota": "Para preparar la cachapa en cámara"
+      },
+      {
+        "nombre": "Queso de mano entero o en lonjas",
+        "nota": "Para la foto de textura y para colocar sobre la cachapa en cámara"
+      },
+      {
+        "nombre": "Maíz fresco (mazorcas)",
+        "nota": "Para la foto macro del maíz"
+      }
+    ],
+    "utileria": [
+      {
+        "nombre": "Plancha o budare",
+        "nota": "Limpia y caliente, para grabar la preparación"
+      },
+      {
+        "nombre": "Empaques de delivery de La Guajira",
+        "nota": "2 empaques"
+      },
+      {
+        "nombre": "Cinta de regalo",
+        "nota": "Para envolver un empaque"
+      }
+    ],
+    "bloques": [
+      {
+        "titulo": "Bloque 1 · Plancha",
+        "contenidos": [
+          "c15",
+          "c13"
+        ],
+        "nota": "Plancha caliente y masa recién molida. Grabamos el sonido real de la cocción."
+      },
+      {
+        "titulo": "Bloque 2 · Fotos de producto",
+        "contenidos": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5",
+          "c7",
+          "c9",
+          "c10",
+          "c12"
+        ],
+        "nota": "Cachapas recién hechas; la Pia se abre al final."
+      },
+      {
+        "titulo": "Bloque 3 · Fritos",
+        "contenidos": [
+          "c6",
+          "c10"
+        ],
+        "nota": "Freír los tequeños justo antes de cada toma."
+      },
+      {
+        "titulo": "Bloque 4 · Empaque",
+        "contenidos": [
+          "c8",
+          "c16"
+        ],
+        "nota": "Empacar justo antes de grabar, con la cachapa caliente."
+      }
+    ]
+  },
+  "url": "https://carlosuzc29-eng.github.io/tableros-de-contenido/la-guajira-food-7fae66.html",
+  "firebase": {
+    "apiKey": "AIzaSyAsH9TxW0ld2aNQejJw6xxZW7fpZiw212Q",
+    "projectId": "nexo-tableros-app"
+  },
+  "revision": {
+    "revisadoPor": "",
+    "fecha": ""
+  },
+  "resetAt": 1795879163547
+}

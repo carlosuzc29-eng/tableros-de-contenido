@@ -3,10 +3,15 @@
   "cuenta": "laguajirafood",
   "meses": [
     {
+      "mes": "2026-12",
+      "etiqueta": "Diciembre 2026",
+      "id": "la-guajira-food-2026-diciembre-f7b71667"
+    },
+    {
       "mes": "2026-11",
       "etiqueta": "Noviembre 2026",
       "id": "la-guajira-food-2026-noviembre-4e112ca2"
     }
   ],
-  "actual": "2026-11"
+  "actual": "2026-12"
 }

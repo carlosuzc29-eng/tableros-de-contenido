@@ -3527,3 +3527,195 @@ body .card.pc .pc-foot { border-top: 1px dashed var(--hr-perf) }
 
 /* Tema claro por defecto (nov 2026): isotipo sobre blanco */
 [data-theme="light"] .nexo-logo-badge { background: #ffffff; border-color: var(--border-color) }
+
+/* ==========================================================================
+   MODO RODAJE v5 (dic 2026)
+   Ficha: primero qué tener y qué grabar (escenas marcables); la idea y el
+   caption quedan plegados. Lista: fecha de publicación y avance por escenas.
+   ========================================================================== */
+
+/* Orden en el celular: escenas antes que checklist y notas */
+@media (max-width: 768px) {
+  #drawer-desc-section { order: 3 }
+  #drawer-check-section { order: 4 }
+  #ps-notes-section { order: 5 }
+  #drawer-media-section { order: 6 }
+}
+
+.rd { display: flex; flex-direction: column; gap: 10px }
+
+/* Necesitas */
+.rd-need {
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--nexo-orange);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--surface-card);
+}
+.rd-k {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--nexo-orange);
+  margin-bottom: 4px;
+}
+.rd-need ul { list-style: none; display: flex; flex-direction: column; gap: 2px }
+.rd-need li { font-size: 14.5px; line-height: 1.45; padding-left: 14px; position: relative }
+.rd-need li::before { content: ''; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--text-muted) }
+
+/* Avance de escenas */
+.rd-prog {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.rd-prog.is-full { color: var(--nexo-green) }
+.rd-bar { flex: 1; height: 4px; border-radius: 2px; background: var(--chip-bg); overflow: hidden }
+.rd-bar > span { display: block; height: 100%; background: var(--nexo-green); border-radius: 2px; transition: width .25s ease }
+
+/* Escenas compactas */
+.rd-escenas {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--surface-card);
+  overflow: hidden;
+}
+.ps-script .sc.rd-sc {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background .15s ease;
+}
+.rd-sc + .rd-sc { border-top: 1px solid var(--border-color) !important }
+.rd-sc:focus-visible { outline: 2px solid var(--nexo-green); outline-offset: -2px }
+@media (hover: hover) and (pointer: fine) {
+  .rd-sc:hover { background: var(--chip-bg) !important }
+}
+.rd-box {
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  border-radius: 6px;
+  border: 1.5px solid var(--text-muted);
+  display: grid;
+  place-items: center;
+  color: transparent;
+  transition: background .15s ease, border-color .15s ease, transform .12s ease;
+}
+.rd-box .ico { width: 14px; height: 14px; stroke-width: 3 }
+.rd-sc:active .rd-box { transform: scale(.9) }
+.rd-sc.is-done .rd-box { background: #3F8A27; border-color: #3F8A27; color: #fff }
+.rd-sc.is-done .rd-sc-body { opacity: .5 }
+.rd-sc.is-done .rd-visual { text-decoration: line-through; text-decoration-color: var(--text-muted) }
+
+.rd-sc-body { display: flex; flex-direction: column; gap: 4px; min-width: 0 }
+.rd-sc-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; line-height: 1.3 }
+.rd-n { font-family: var(--font-mono); font-size: 13px; font-weight: 700; color: var(--text-main) }
+.rd-n::before { content: 'Escena '; font-weight: 500; color: var(--text-muted) }
+.rd-t { font-family: var(--font-mono); font-size: 12px; color: var(--text-muted) }
+.rd-rest { font-size: 13px; font-weight: 600; color: var(--text-main) }
+
+.rd-sc-body p { margin: 0; line-height: 1.45 }
+.rd-visual { font-size: 15.5px; font-weight: 500; color: var(--text-main) }
+.rd-visual::first-letter { text-transform: uppercase }
+.rd-lab {
+  display: inline-block;
+  margin-right: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+.rd-voz {
+  font-size: 14.5px;
+  color: var(--text-main);
+  padding-left: 10px;
+  border-left: 2px solid var(--nexo-orange);
+}
+.rd-voz .rd-lab { color: var(--nexo-orange) }
+.rd-pantalla {
+  align-self: flex-start;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  background: var(--nexo-green-soft);
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+.rd-pantalla .rd-lab { color: #3F8A27 }
+.rd-otra { font-size: 14px; color: var(--text-main) }
+.rd-otra .rd-lab { color: var(--text-muted) }
+
+/* Guion sin escenas (voz en off o texto corrido) */
+.rd > .sc-sub { margin-top: 6px; font-size: 12px; letter-spacing: .1em; color: var(--text-muted) }
+.rd > .sc-p { font-size: 15.5px; line-height: 1.6 }
+
+/* Plegables: idea y caption */
+.rd-more {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: transparent;
+}
+.rd-more + .rd-more { margin-top: -2px }
+.rd-more summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  -webkit-tap-highlight-color: transparent;
+}
+.rd-more summary::-webkit-details-marker { display: none }
+.rd-more summary::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .2s ease;
+  flex-shrink: 0;
+}
+.rd-more[open] summary::before { transform: rotate(45deg) }
+.rd-more[open] summary { color: var(--text-main) }
+.rd-more-body { padding: 0 12px 12px; display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; line-height: 1.55 }
+.rd-more-body .sc-sub { margin-top: 4px; font-size: 11px; letter-spacing: .1em; color: var(--text-muted) }
+
+/* Lista: fecha de publicación y avance por escenas */
+.pc-chip-date, .ps-chip-date {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border-color);
+}
+.pc-esc.is-full { color: var(--nexo-green) }
+.pc-preview { -webkit-line-clamp: 2 }
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-bar > span, .rd-box, .rd-more summary::before { transition: none }
+}

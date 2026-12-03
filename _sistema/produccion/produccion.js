@@ -238,6 +238,7 @@
         if (forceTodo) {
           c.estado = 'todo';
           c.subtareas.forEach(st => st.done = false);
+          c.escenasHechas = [];
         }
         if (!(c.estado in counts)) c.estado = 'todo';
         orden.push(c.id);
@@ -335,6 +336,10 @@
           }
           if (typeof rCard.notas === 'string' && (local.notas || '') !== rCard.notas && !isFieldLocked(local.id, 'notas')) {
             local.notas = rCard.notas;
+            changed = true;
+          }
+          if (Array.isArray(rCard.escenasHechas) && JSON.stringify(rCard.escenasHechas.map(String)) !== JSON.stringify((local.escenasHechas || []).map(String))) {
+            local.escenasHechas = rCard.escenasHechas.map(String);
             changed = true;
           }
           if (typeof rCard.sede === 'string' && (local.sede || '') !== rCard.sede) {
@@ -541,6 +546,209 @@
         .join(' · ');
     }
 
+    // ── MODO RODAJE (v5) ───────────────────────────────────────────────────
+    // Separa la descripción en lo que importa en el set: qué tener a la mano,
+    // las escenas (marcables) y el guion; la idea y el caption quedan plegados.
+    // Solo presentación: el texto original no se modifica.
+    const RE_META_PUBLICA = /(?:se\s+)?publica(?:\s+el)?\s*:?\s*(\d{1,2}\/\d{1,2})/i;
+    const RE_META_ADS = /sube\s+a\s+ads\s*:?\s*(\d{1,2}\/\d{1,2})/i;
+    const RE_ENCABEZADO_DOS_PUNTOS = /^([A-Za-zÁÉÍÓÚÑÜáéíóúñü][A-Za-zÁÉÍÓÚÑÜáéíóúñü /()]{1,40}):$/;
+
+    function sinTildes(s) {
+      return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+    }
+    function tipoSeccion(nombre) {
+      const n = sinTildes(nombre);
+      if (/^(necesitas|insumos|utileria|materiales|props)\b/.test(n)) return 'necesitas';
+      if (/^(idea|como crearlo|concepto|objetivo|enfoque|contexto|direccion|estilo)\b/.test(n)) return 'contexto';
+      if (/^(caption|copy|hashtags?|pie de foto|texto del post|descripcion del post)\b/.test(n)) return 'publicar';
+      if (/^(guion|script|escenas|desarrollo|voz en off|locucion)\b/.test(n)) return 'guion';
+      return '';
+    }
+    function claseEtiqueta(etiqueta) {
+      const tono = TONO_ETIQUETA[sinTildes(etiqueta)] || '';
+      return tono === 'cyan' ? 'visual' : tono === 'orange' ? 'voz' : tono === 'green' ? 'pantalla' : 'otra';
+    }
+
+    function leerGuion(texto) {
+      const r = { publica: '', subeAds: '', necesitas: [], guion: [], contexto: [], publicar: [], escenas: 0 };
+      let seccion = 'guion';
+      let escena = null;
+      let parrafo = null;
+      const destino = () => (seccion === 'contexto' ? r.contexto : seccion === 'publicar' ? r.publicar : r.guion);
+      const cerrarParrafo = () => { parrafo = null; };
+      const cerrarEscena = () => { escena = null; cerrarParrafo(); };
+      const agregarLinea = line => {
+        if (!parrafo) { parrafo = { t: 'p', lineas: [] }; destino().push(parrafo); }
+        parrafo.lineas.push(line);
+      };
+      const cambiarSeccion = s => { cerrarEscena(); seccion = s; };
+
+      String(texto || '').replace(/\r\n?/g, '\n').split('\n').forEach(raw => {
+        const line = raw.trim();
+        if (!line) { cerrarParrafo(); return; }
+
+        // Datos de calendario: van a la cabecera, no al cuerpo
+        if (/^pauta:/i.test(line)) return;
+        if (line.length <= 70) {
+          const mA = line.match(RE_META_ADS);
+          if (mA) { r.subeAds = mA[1]; if (!RE_META_PUBLICA.test(line)) return; }
+          const mP = line.match(RE_META_PUBLICA);
+          if (mP) { r.publica = mP[1]; return; }
+        }
+
+        // Escena
+        const mEsc = line.match(RE_ESCENA);
+        if (mEsc && line.length <= 90) {
+          cerrarEscena();
+          if (seccion !== 'guion') seccion = 'guion';
+          let resto = (mEsc[2] || '').trim();
+          let tiempo = '';
+          const mT = resto.match(RE_TIEMPO);
+          if (mT) { tiempo = mT[1]; resto = (mT[2] || '').trim(); }
+          const numero = (mEsc[1].match(/\d+/) || [''])[0];
+          escena = { t: 'esc', idx: r.escenas, numero: numero || String(r.escenas + 1), etiqueta: mEsc[1], tiempo, resto, lineas: [] };
+          r.escenas++;
+          r.guion.push(escena);
+          return;
+        }
+
+        // Encabezado de sección ("GUION / TEXTO:", "CAPTION:", "IDEA", "NECESITAS:")
+        const mDos = line.match(RE_ENCABEZADO_DOS_PUNTOS);
+        const nombreEnc = mDos ? mDos[1] : (esEncabezadoMayus(line) ? line : '');
+        if (nombreEnc) {
+          const tipo = tipoSeccion(nombreEnc);
+          if (tipo) {
+            cambiarSeccion(tipo);
+            if (tipo === 'contexto' || tipo === 'publicar') destino().push({ t: 'sub', txt: nombreEnc.replace(/:$/, '') });
+            return;
+          }
+          if (seccion === 'necesitas') cambiarSeccion('guion');
+          cerrarEscena();
+          destino().push({ t: 'sub', txt: nombreEnc.replace(/:$/, '') });
+          return;
+        }
+
+        // "Etiqueta: valor"
+        const mEt = line.match(RE_ETIQUETA);
+        if (mEt && mEt[1].trim().split(/\s+/).length <= 4) {
+          const etiqueta = mEt[1].trim();
+          const valor = mEt[2].trim();
+          const tipo = tipoSeccion(etiqueta);
+          if (!escena && (tipo === 'contexto' || tipo === 'publicar')) {
+            cambiarSeccion(tipo);
+            destino().push({ t: 'sub', txt: etiqueta });
+            agregarLinea(valor);
+            return;
+          }
+          if (escena) {
+            escena.lineas.push({ clase: claseEtiqueta(etiqueta), etiqueta, val: valor });
+            return;
+          }
+        }
+
+        if (seccion === 'necesitas') {
+          r.necesitas.push(line.replace(/^[-•·*]\s*/, ''));
+          return;
+        }
+        if (escena) {
+          escena.lineas.push({ clase: 'visual', etiqueta: '', val: line });
+          return;
+        }
+        agregarLinea(line);
+      });
+      return r;
+    }
+
+    function renderBloques(bloques) {
+      return bloques.map(b => {
+        if (b.t === 'sub') return `<div class="sc-sub">${escapeHTML(b.txt)}</div>`;
+        if (b.t === 'p') return `<p class="sc-p">${b.lineas.map(escapeHTML).join('<br>')}</p>`;
+        return '';
+      }).join('');
+    }
+
+    function escenasHechasSet(card) {
+      return new Set((Array.isArray(card.escenasHechas) ? card.escenasHechas : []).map(String));
+    }
+
+    const detallesAbiertos = new Set();
+    function renderGuionRodaje(card) {
+      const g = leerGuion(card.descripcion);
+      const hechas = escenasHechasSet(card);
+      let html = '';
+
+      if (g.necesitas.length) {
+        html += `<div class="rd-need"><div class="rd-k">Necesitas</div><ul>${g.necesitas.map(n => `<li>${escapeHTML(n)}</li>`).join('')}</ul></div>`;
+      }
+
+      if (g.escenas) {
+        const n = g.guion.filter(b => b.t === 'esc' && hechas.has(String(b.idx))).length;
+        const pct = Math.round(n / g.escenas * 100);
+        html += `<div class="rd-prog${n === g.escenas ? ' is-full' : ''}"><span>${n} de ${g.escenas} grabadas</span><span class="rd-bar"><span style="width:${pct}%"></span></span></div>`;
+      }
+
+      let enLista = false;
+      g.guion.forEach(b => {
+        if (b.t === 'esc') {
+          if (!enLista) { html += '<div class="rd-escenas">'; enLista = true; }
+          const hecha = hechas.has(String(b.idx));
+          const cuerpo = b.lineas.map(l => {
+            if (l.clase === 'visual') return `<p class="rd-visual">${escapeHTML(l.val)}</p>`;
+            if (l.clase === 'voz') return `<p class="rd-voz"><span class="rd-lab">Voz</span>${escapeHTML(l.val)}</p>`;
+            if (l.clase === 'pantalla') return `<p class="rd-pantalla"><span class="rd-lab">En pantalla</span>${escapeHTML(l.val)}</p>`;
+            return `<p class="rd-otra"><span class="rd-lab">${escapeHTML(l.etiqueta)}</span>${escapeHTML(l.val)}</p>`;
+          }).join('');
+          html += `<div class="sc rd-sc${hecha ? ' is-done' : ''}" data-escena="${b.idx}" role="button" tabindex="0" aria-pressed="${hecha}" aria-label="Escena ${escapeHTML(b.numero)}${hecha ? ', grabada' : ''}">` +
+            `<span class="rd-box" aria-hidden="true"><svg class="ico"><use href="#i-check"></use></svg></span>` +
+            `<div class="rd-sc-body"><div class="rd-sc-top"><span class="rd-n">${escapeHTML(b.numero)}</span>` +
+            (b.tiempo ? `<span class="rd-t">${escapeHTML(b.tiempo)}</span>` : '') +
+            (b.resto ? `<span class="rd-rest">${escapeHTML(b.resto)}</span>` : '') +
+            `</div>${cuerpo}</div></div>`;
+          return;
+        }
+        if (enLista) { html += '</div>'; enLista = false; }
+        html += renderBloques([b]);
+      });
+      if (enLista) html += '</div>';
+
+      const plegable = (clave, titulo, bloques) => {
+        if (!bloques.length) return '';
+        const abierto = detallesAbiertos.has(card.id + ':' + clave) ? ' open' : '';
+        return `<details class="rd-more" data-k="${clave}"${abierto}><summary>${titulo}</summary><div class="rd-more-body">${renderBloques(bloques)}</div></details>`;
+      };
+      html += plegable('contexto', 'Idea y cómo crearlo', g.contexto);
+      html += plegable('publicar', 'Caption para publicar', g.publicar);
+
+      return { html: `<div class="rd">${html}</div>`, g };
+    }
+
+    // Lo que se muestra debajo del título en la lista: la idea o el inicio del guion, sin ruido
+    function resumenTarjeta(g) {
+      const primerParrafo = bloques => {
+        const p = bloques.find(b => b.t === 'p');
+        return p ? p.lineas.join(' ') : '';
+      };
+      const idea = primerParrafo(g.contexto);
+      if (idea) return idea;
+      const esc = g.guion.find(b => b.t === 'esc' && b.lineas.length);
+      if (esc) return esc.lineas[0].val;
+      return primerParrafo(g.guion);
+    }
+
+    function toggleEscena(cardId, idx) {
+      const card = state.contenidos.find(c => c.id === cardId);
+      if (!card) return;
+      const set = escenasHechasSet(card);
+      const k = String(idx);
+      if (set.has(k)) set.delete(k); else set.add(k);
+      card.escenasHechas = Array.from(set).sort((a, b) => Number(a) - Number(b));
+      saveState();
+      renderCards();
+      if (currentDrawerCardId === cardId) updateDrawerContent(card);
+      syncCardFieldsToFirestore(cardId, ['escenasHechas']);
+    }
+
     // ── RENDER DE TARJETAS KANBAN (v3 - DIFERENCIAL KEYED) ─────────────────
     function getCardInnerHtml(c, index) {
       const tipoCfg = TIPOS[c.tipo] || TIPOS['otro'];
@@ -550,9 +758,13 @@
       const refs = c.mediaLinks ? c.mediaLinks.length : 0;
       const seqNum = String(index + 1).padStart(2, '0');
       const hora = extraerPauta(c.descripcion);
-      const escenas = analizarGuion(c.descripcion).escenas;
-      const preview = vistaPreviaGuion(c.descripcion);
+      const g = leerGuion(c.descripcion);
+      const escenas = g.escenas;
+      const preview = resumenTarjeta(g);
       const nota = String(c.notas || '').trim();
+      const hechasSet = escenasHechasSet(c);
+      const escHechas = g.guion.filter(b => b.t === 'esc' && hechasSet.has(String(b.idx))).length;
+      const escPct = escenas ? Math.round(escHechas / escenas * 100) : 0;
 
       const estadoHtml = c.estado === 'grabando'
         ? `<span class="pc-state pc-state-rec"><span class="pc-rec-dot"></span>Grabando</span>`
@@ -560,7 +772,7 @@
 
       let meta = '';
       if (hora) meta += `<span class="pc-meta"><svg class="ico"><use href="#i-clock"></use></svg>${escapeHTML(hora)}</span>`;
-      if (escenas) meta += `<span class="pc-meta"><svg class="ico"><use href="#i-clapperboard"></use></svg>${escenas} escena${escenas > 1 ? 's' : ''}</span>`;
+      if (escenas) meta += `<span class="pc-meta pc-progress pc-esc${escHechas === escenas ? ' is-full' : ''}" title="${escHechas} de ${escenas} escenas grabadas"><svg class="ico"><use href="#i-clapperboard"></use></svg>${escHechas}/${escenas} escenas<span class="pc-bar"><span style="width:${escPct}%"></span></span></span>`;
       if (refs) meta += `<span class="pc-meta" title="${refs} referencia(s)"><svg class="ico"><use href="#i-link"></use></svg>${refs}</span>`;
       if (total) meta += `<span class="pc-meta pc-progress" title="${done} de ${total} pasos"><svg class="ico"><use href="#i-list-checks"></use></svg>${done}/${total}<span class="pc-bar"><span style="width:${pct}%"></span></span></span>`;
 
@@ -569,6 +781,7 @@
           <span class="pc-num">${seqNum}</span>
           <span class="card-type-badge pc-type" style="background:${tipoCfg.bg}; color:${tipoCfg.color}; border:1px solid ${tipoCfg.border}">${escapeHTML(tipoCfg.label)}</span>
           ${esAds(c) ? '<span class="pc-chip pc-chip-ads">ADS</span>' : ''}
+          ${g.publica ? `<span class="pc-chip pc-chip-date">Publica ${escapeHTML(g.publica)}</span>` : ''}
           ${c.sede && c.sede.trim() ? `<span class="pc-chip"><svg class="ico"><use href="#i-map-pin"></use></svg>${escapeHTML(c.sede)}</span>` : ''}
           <span class="pc-spacer"></span>
           ${estadoHtml}
@@ -626,6 +839,7 @@
         c.sede || '',
         c.notas || '',
         c.descripcion || '',
+        (c.escenasHechas || []).join(','),
         doneCount,
         totalCount,
         refsCount,
@@ -1219,8 +1433,33 @@
       const btn = $id('btn-edit-script');
       if (!view || !editor) return;
       const texto = card.descripcion || '';
-      const r = analizarGuion(texto);
-      if (meta) meta.textContent = r.escenas ? `${r.escenas} escena${r.escenas > 1 ? 's' : ''}` : '';
+      const r = renderGuionRodaje(card);
+      if (meta) meta.textContent = '';
+      // Fecha de publicación (sacada del guion para no ensuciar el cuerpo)
+      let pub = $id('ps-publica');
+      if (!pub) {
+        const left = document.querySelector('#side-drawer .ps-head-left');
+        if (left) {
+          pub = document.createElement('span');
+          pub.id = 'ps-publica';
+          pub.className = 'ps-chip ps-chip-date';
+          const ref = $id('drawer-sede-pill');
+          left.insertBefore(pub, ref || null);
+        }
+      }
+      if (pub) {
+        pub.textContent = r.g.publica ? 'Publica ' + r.g.publica : '';
+        pub.style.display = r.g.publica ? 'inline-flex' : 'none';
+      }
+      // Nombre de la sección según lo que contiene
+      const label = document.querySelector('#drawer-desc-section .ps-sec-label');
+      if (label) {
+        const nombre = r.g.escenas ? 'Escenas' : (card.tipo === 'otro' ? 'Indicaciones' : 'Guion');
+        if (label.dataset.nombre !== nombre) {
+          label.innerHTML = `<svg class="ico"><use href="#i-${r.g.escenas ? 'clapperboard' : 'file-text'}"></use></svg> ${nombre}`;
+          label.dataset.nombre = nombre;
+        }
+      }
       if (scriptEditMode) {
         view.style.display = 'none';
         empty.style.display = 'none';
@@ -1468,6 +1707,32 @@
           if (id) scheduleFieldSave(id, 'descripcion', () => ed.value, 800);
         });
         ed.addEventListener('blur', () => { if (currentDrawerCardId) flushPendingEdits(currentDrawerCardId, 'descripcion'); });
+      }
+
+      // Modo rodaje: marcar escenas y recordar qué plegables están abiertos
+      const vista = $id('drawer-desc');
+      if (vista) {
+        const marcar = e => {
+          const sc = e.target.closest('[data-escena]');
+          if (!sc || !currentDrawerCardId) return false;
+          toggleEscena(currentDrawerCardId, sc.dataset.escena);
+          const nuevo = vista.querySelector(`[data-escena="${sc.dataset.escena}"]`);
+          if (nuevo && e.type === 'keydown') nuevo.focus({ preventScroll: true });
+          return true;
+        };
+        vista.addEventListener('click', e => {
+          if (window.getSelection && String(window.getSelection())) return; // seleccionando texto
+          marcar(e);
+        });
+        vista.addEventListener('keydown', e => {
+          if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('[data-escena]')) { e.preventDefault(); marcar(e); }
+        });
+        vista.addEventListener('toggle', e => {
+          const d = e.target;
+          if (!d || !d.matches || !d.matches('details.rd-more') || !currentDrawerCardId) return;
+          const k = currentDrawerCardId + ':' + d.dataset.k;
+          if (d.open) detallesAbiertos.add(k); else detallesAbiertos.delete(k);
+        }, true);
       }
 
       // Flechas para pasar de tarjeta cuando la ficha está abierta (sin animación: acción repetida)
@@ -1845,6 +2110,7 @@
           url: String(m.url || '')
         })) : [],
         notas: String(c.notas || ''),
+        escenasHechas: Array.isArray(c.escenasHechas) ? c.escenasHechas.map(String) : [],
         ...(c.ads === true ? { ads: true } : {}),
         ...(c.subidaAds ? { subidaAds: String(c.subidaAds) } : {})
       };

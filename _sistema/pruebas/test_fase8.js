@@ -280,6 +280,30 @@ const esperar = async (cond, ms = 4000) => {
       console.log('✓ f) Checklist: agregar, renombrar, quitar y marcar se sincroniza entre teléfonos');
     }
 
+    // h) Modo rodaje: marcar una escena en A llega a B (ficha y tarjeta)
+    {
+      const pa = A.page;
+      await pa.evaluate(() => openDrawer('c1'));
+      await pa.waitForTimeout(300);
+      await pa.locator('#drawer-desc [data-escena="0"]').click();
+      assert.ok(await esperar(() => JSON.stringify(doc.tarjetas.c1.escenasHechas) === '["0"]'), 'La escena marcada debe guardarse en Firestore');
+      assert.ok(await esperar(async () => (await B.page.locator('.card[data-id="c1"] .pc-esc').textContent()).includes('1/1')), 'La tarjeta en B debe mostrar 1/1 escenas');
+      await B.page.evaluate(() => openDrawer('c1'));
+      assert.ok(await esperar(async () => (await B.page.locator('#drawer-desc [data-escena="0"].is-done').count()) === 1), 'B debe ver la escena como grabada');
+      await pa.locator('#drawer-desc [data-escena="0"]').click();
+      assert.ok(await esperar(() => JSON.stringify(doc.tarjetas.c1.escenasHechas) === '[]'), 'Desmarcar la escena debe guardarse');
+      // Idea y caption plegados; la fecha de publicación sale del cuerpo
+      await pa.locator('#btn-edit-script').click();
+      await pa.locator('#ps-script-editor').fill('Se publica: 14/11\n\nIDEA\nUna idea.\n\nGUION\nESCENA 1 · 0–2 s\nVisual: Plano.\n\nCAPTION:\nTexto del post.');
+      await pa.locator('#btn-edit-script').click();
+      await pa.waitForTimeout(300);
+      assert.strictEqual(await pa.locator('#drawer-desc details.rd-more').count(), 2, 'Idea y caption deben ir plegados');
+      assert.ok(!(await pa.locator('#drawer-desc details.rd-more[open]').count()), 'Los plegables arrancan cerrados');
+      assert.ok((await pa.locator('#ps-publica').textContent()).includes('14/11'), 'La fecha de publicación va en la cabecera');
+      assert.ok(!(await pa.locator('#drawer-desc .rd-escenas').textContent()).includes('Se publica'), 'La fecha no se repite en las escenas');
+      console.log('✓ h) Modo rodaje: escenas marcables sincronizadas; idea y caption plegados');
+    }
+
     // g) Sin errores ni desborde horizontal
     {
       for (const P of [A, B]) {

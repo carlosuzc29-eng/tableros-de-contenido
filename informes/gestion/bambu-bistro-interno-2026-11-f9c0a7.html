@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="nexo-informe" content="gestion"><meta name="nexo-cliente" content="Bambú Bistro">
+<meta name="nexo-periodo" content="2026-11">
+<title>Informe de gestión y rendimiento · Bambú Bistro · Octubre y Noviembre 2026 (interno)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg-0:#06090c;--bg-1:#0c1116;--bg-2:#141b22;--ink:#f4f6f7;--ink-dim:#a8adb3;--ink-faint:#979797;
+--azul:#1F3549;--azul-tint:#4A7A9E;--verde:#5CB83E;--naranja:#E64A00;--border:rgba(255,255,255,0.08);
+--glass-bg:rgba(20,27,34,0.5);--glass-border:rgba(255,255,255,0.10);--glass-blur:blur(26px) saturate(140%);}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg-0);color:var(--ink);font-family:'Futura','Jost','Century Gothic',sans-serif;font-weight:400;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 85% -10%,rgba(31,53,73,.55),transparent 60%),radial-gradient(700px 400px at -10% 30%,rgba(92,184,62,.07),transparent 60%);pointer-events:none;z-index:0}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--verde);z-index:50}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:56px 0;border-top:1px solid var(--border)}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:8px}
+h3{font-size:18px;margin-bottom:6px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--verde);font-weight:600;margin-bottom:10px}
+.lead{color:var(--ink-dim);max-width:760px;margin-bottom:28px}
+.meta{font-size:12px;color:var(--ink-faint);margin-top:14px}
+.glass{background:var(--glass-bg);border:1px solid var(--glass-border);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border-radius:18px}
+/* hero */
+.hero{padding:44px 0 56px;border-top:0}
+.logo{display:inline-block;padding:14px 16px;margin-bottom:38px}
+.logo .l1{font-weight:700;font-size:30px;letter-spacing:.14em;line-height:1;color:var(--ink)}
+.logo .l2{font-weight:600;font-size:10.5px;letter-spacing:.28em;color:var(--verde);margin-top:6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid var(--azul-tint);color:#cfe0ec;background:rgba(31,53,73,.6);margin-bottom:18px}
+.tag.int{border-color:var(--naranja);color:#ffd7c4;background:rgba(230,74,0,.12);margin-left:6px}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin-bottom:12px}
+.hero .sub{font-size:clamp(16px,2.2vw,20px);color:var(--ink-dim)}
+.hero .range{margin-top:18px;font-size:13px;color:var(--ink-faint);max-width:760px}
+.hero-stat{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-stat .glass{padding:18px 22px;min-width:200px;flex:1}
+.big{font-size:clamp(30px,4.4vw,44px);font-weight:700;line-height:1.05}
+.lbl{font-size:13px;color:var(--ink-dim)}
+/* stats grid */
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{padding:20px}
+.card .val{font-size:32px;font-weight:700;line-height:1.1;margin:6px 0 4px}
+.delta{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px}
+.up{color:var(--verde);background:rgba(92,184,62,.12)}
+.down{color:var(--naranja);background:rgba(230,74,0,.12)}
+.flat{color:var(--ink-dim);background:rgba(255,255,255,.06)}
+.nodata{font-style:italic;color:var(--ink-faint)}
+.note{font-size:12.5px;color:var(--ink-faint);margin-top:8px}
+/* tables */
+.tbl-wrap{overflow-x:auto;border-radius:14px;border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+th{background:var(--azul);text-align:left;padding:12px 14px;font-weight:600;font-size:12.5px;letter-spacing:.04em;cursor:pointer;white-space:nowrap;user-select:none}
+th.sorted:after{content:" ↓";color:var(--verde)}
+td{padding:11px 14px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* bars */
+.bars{display:flex;align-items:flex-end;gap:18px;height:220px;padding:20px 10px 0}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar .b{width:100%;max-width:120px;border-radius:10px 10px 4px 4px;background:var(--azul);transition:height 1.1s cubic-bezier(.2,.7,.2,1);height:0}
+.bar.hl .b{background:var(--verde)}
+.bar .bv{font-weight:700;font-size:18px;margin-bottom:6px}
+.bar .bl{font-size:13px;color:var(--ink-dim);margin-top:8px}
+/* chart */
+.chart{padding:18px 18px 10px}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-dim);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+/* top/flop */
+.post{padding:20px;display:flex;flex-direction:column;gap:6px}
+.post .k{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.post.top .k{color:var(--verde)}.post.flop .k{color:var(--naranja)}
+.post .t{font-weight:700;font-size:17px;line-height:1.3}
+.post .m{font-size:13px;color:var(--ink-dim)}
+.post .why{font-size:14px;margin-top:6px;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:12px;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.06);color:var(--ink-dim)}
+/* insights */
+.ins{padding:22px;border-left:3px solid var(--verde)}
+.ins .num{font-size:30px;font-weight:700;color:var(--verde);line-height:1}
+.ins p{margin-top:8px;color:var(--ink-dim);font-size:14.5px}
+.ins p b{color:var(--ink)}
+.pat{padding:18px 20px}
+.pat p{color:var(--ink-dim);font-size:14.5px;margin-top:4px}
+/* actions */
+.act{display:grid;grid-template-columns:120px 1fr 220px;gap:16px;padding:18px 20px;align-items:start}
+.urg{font-size:11.5px;font-weight:700;letter-spacing:.1em;padding:5px 10px;border-radius:999px;text-align:center;color:#fff}
+.u1{background:var(--naranja)}.u2{background:rgba(230,74,0,.6)}.u3{background:rgba(230,74,0,.28);color:#ffd7c4}
+.act h3{font-size:16px}.act p{font-size:14px;color:var(--ink-dim)}
+.imp{font-size:13px;color:var(--ink-dim);border-left:2px solid var(--verde);padding-left:10px}
+.imp b{color:var(--verde);display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.stack>*+*{margin-top:12px}
+.alert{padding:16px 18px;border-left:3px solid var(--naranja);font-size:14px;color:var(--ink-dim)}
+.alert b{color:#ffd7c4}
+.ok{padding:16px 18px;border-left:3px solid var(--verde);font-size:14px;color:var(--ink-dim)}
+.ok b{color:var(--ink)}
+footer{padding:40px 0 60px;border-top:1px solid var(--border);color:var(--ink-dim);font-size:14px}
+footer .sum{font-size:17px;color:var(--ink);font-weight:600;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:860px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.act{grid-template-columns:1fr}}
+@media (max-width:520px){.g4,.g2{grid-template-columns:1fr}.bars{gap:10px}.card .val{font-size:28px}section{padding:44px 0}}
+</style></head><body><div id="progress"></div><div class="wrap"><header class="hero">
+<div class="logo"><div class="l1">NEXO</div><div class="l2">AGENCIA CREATIVA</div></div><br>
+<span class="tag">Informe de gestión y rendimiento</span><span class="tag int">Uso interno · no enviar al cliente</span>
+<h1>Bambú Bistro</h1>
+<p class="sub">Gestión de redes · Octubre y Noviembre 2026 · Instagram @rest_bambu</p>
+<p class="range">Datos de Instagram leídos en Meta Business Suite (Estadísticas) el 07/12/2026, con rangos exactos 01/10/2026 – 31/10/2026 y 01/11/2026 – 30/11/2026. Base de comparación: 31/08/2026 – 30/09/2026 (rango anterior que calcula Meta).</p>
+<div class="hero-stat">
+<div class="glass"><div class="big" data-count="36284">36.284</div><div class="lbl">visualizaciones en Instagram en los dos meses</div></div>
+<div class="glass"><div class="big" data-count="207" data-pre="+">+207</div><div class="lbl">nuevos seguidores en octubre y noviembre</div></div>
+<div class="glass"><div class="big" data-count="11">11</div><div class="lbl">publicaciones en el feed (oct + nov)</div></div>
+</div></header><section><div class="eyebrow">01 · Gestión</div><h2>Lo que ejecutamos</h2>
+<p class="lead">Piezas de feed planificadas y publicadas en cada mes, según el calendario de producción de Nexo.</p>
+<div class="grid g2">
+<div class="glass card reveal"><div class="lbl">Octubre</div><div class="val">7 de 7</div><span class="delta up">▲ 100% de cumplimiento</span>
+<div class="chips"><span class="chip">4 reels</span><span class="chip">2 carruseles</span><span class="chip">1 foto</span></div></div>
+<div class="glass card reveal"><div class="lbl">Noviembre</div><div class="val">4 de 5</div><span class="delta down">▼ 80% de cumplimiento</span>
+<div class="chips"><span class="chip">3 reels</span><span class="chip">1 carrusel</span></div>
+<p class="note">La pieza “Dime con quién vienes y te digo qué pedir” se publicó a inicios de diciembre.</p></div>
+</div>
+<div class="glass ok reveal" style="margin-top:14px"><b>Historias:</b> se publicaron historias de forma constante en ambos meses (promoción del día, sedes, platos). Su número exacto no quedó registrado en el calendario, así que no lo reportamos como cifra.</div>
+<div class="tbl-wrap reveal" style="margin-top:18px"><table><thead><tr><th>Tarea (lista PRODUCCIÓN)</th><th>Estado en ClickUp</th><th>Fecha límite</th><th>Publicada</th></tr></thead><tbody>
+<tr><td>Bucle provocativo al fuego</td><td>completado</td><td>—</td><td>09/10 · Reel</td></tr>
+<tr><td>Sal de la rutina</td><td>completado</td><td>14/10</td><td>17/10 · Foto</td></tr>
+<tr><td>Carrusel distintas opciones</td><td>completado</td><td>—</td><td>16/10 · Carrusel</td></tr>
+<tr><td>Qué probar si vienes por primera vez</td><td>completado</td><td>—</td><td>22/10 · Carrusel</td></tr>
+<tr><td>Armemos el plato</td><td>completado</td><td>—</td><td>28/10 · Reel (sándwich de solomo)</td></tr>
+<tr><td>Celebraciones y espacios para reservar</td><td>completado</td><td>—</td><td>29/10 · Reel</td></tr>
+<tr><td>La comida / La experiencia</td><td>completado</td><td>—</td><td>31/10 · Reel</td></tr>
+<tr><td>Destacadas</td><td>por revisar</td><td>07/10</td><td><span class="nodata">Pendiente desde octubre</span></td></tr>
+<tr><td>POV: viniste a almorzar y terminaste pasando la tarde</td><td>completado</td><td>—</td><td>03/11 · Reel</td></tr>
+<tr><td>Qué almorzar en Bambú por menos de 8$</td><td>completado</td><td>—</td><td>20/11 · Reel</td></tr>
+<tr><td>Dime con quién vienes y te digo qué pedir</td><td>completado</td><td>20/11</td><td>Salió en diciembre (1–6 dic), fuera del mes</td></tr>
+<tr><td>Bambú tiene dos casas</td><td>completado</td><td>24/11</td><td>24/11 · Carrusel</td></tr>
+<tr><td>Bucle provocativo navideño</td><td>completado</td><td>—</td><td>26/11 · Reel</td></tr>
+</tbody></table></div>
+<p class="note">Fórmula: piezas de feed publicadas en el mes / piezas planificadas para ese mes en la lista PRODUCCIÓN de la carpeta BAMBU BISTRO en ClickUp × 100. La mayoría de las tareas no tiene fecha límite cargada, así que el mes de cada pieza se asignó por su fecha real de publicación en Instagram. “Destacadas” no cuenta como pieza de feed. Las historias no se planifican en ClickUp y no se incluyen en el cálculo.</p></section><section><div class="eyebrow">02 · Rendimiento</div><h2>Cómo respondió la cuenta</h2>
+<p class="lead">Noviembre comparado con octubre. Todo el crecimiento fue orgánico: no hubo campañas pagadas activas en estos dos meses.</p>
+<div class="grid g3">
+<div class="glass card reveal"><div class="lbl">Visualizaciones</div><div class="val" data-count="20080">20.080</div><span class="delta up">▲ 24% vs. oct</span><p class="note">Octubre: 16.204</p></div>
+<div class="glass card reveal"><div class="lbl">Cuentas alcanzadas</div><div class="val">2,8 mil</div><span class="delta up">▲ 17% vs. oct</span><p class="note">Octubre: 2,4 mil (Meta solo muestra esta cifra redondeada)</p></div>
+<div class="glass card reveal"><div class="lbl">Nuevos seguidores</div><div class="val" data-count="119">119</div><span class="delta up">▲ 35% vs. oct</span><p class="note">Octubre: 88 · Total al 07/12: 1.621</p></div>
+<div class="glass card reveal"><div class="lbl">Interacciones</div><div class="val" data-count="627">627</div><span class="delta down">▼ 10% vs. oct</span><p class="note">Octubre: 698</p></div>
+<div class="glass card reveal"><div class="lbl">Visitas al perfil</div><div class="val" data-count="573">573</div><span class="delta down">▼ 3% vs. oct</span><p class="note">Octubre: 588</p></div>
+<div class="glass card reveal"><div class="lbl">Clics en el enlace</div><div class="val" data-count="11">11</div><span class="delta up">▲ 83% vs. oct</span><p class="note">Octubre: 6</p></div>
+</div>
+<p class="meta">Leído de Meta Business Suite › Estadísticas › Resultados (Instagram) · 07/12/2026 · rangos 01/10–31/10 y 01/11–30/11. Visualizaciones incluyen 22 (oct) y 145 (nov) de Facebook.</p>
+</section><section><div class="eyebrow">03 · Comparativa mensual</div><h2>La evolución desde septiembre</h2>
+<p class="lead">Septiembre fue el mes de arranque de la gestión. Así se movieron las visualizaciones mes a mes.</p>
+<div class="glass reveal" style="padding:10px 16px 18px"><div class="bars">
+<div class="bar"><div class="bv">2.144</div><div class="b" data-h="11"></div><div class="bl">Septiembre*</div></div>
+<div class="bar"><div class="bv">16.204</div><div class="b" data-h="81"></div><div class="bl">Octubre</div></div>
+<div class="bar hl"><div class="bv">20.080</div><div class="b" data-h="100"></div><div class="bl">Noviembre</div></div>
+</div></div>
+<div class="tbl-wrap reveal" style="margin-top:18px"><table><thead><tr><th>Instagram</th><th class="num">Septiembre*</th><th class="num">Octubre</th><th class="num">Δ oct vs. sep</th><th class="num">Noviembre</th><th class="num">Δ nov vs. oct</th></tr></thead><tbody>
+<tr><td>Visualizaciones</td><td class="num">2.144</td><td class="num">16.204</td><td class="num"><span class="delta up">▲ 656%</span></td><td class="num">20.080</td><td class="num"><span class="delta up">▲ 24%</span></td></tr>
+<tr><td>Cuentas alcanzadas</td><td class="num">≈ 580</td><td class="num">2,4 mil</td><td class="num"><span class="delta up">▲ 315%</span></td><td class="num">2,8 mil</td><td class="num"><span class="delta up">▲ 17%</span></td></tr>
+<tr><td>Interacciones</td><td class="num">38</td><td class="num">698</td><td class="num"><span class="delta up">▲ 1.737%</span></td><td class="num">627</td><td class="num"><span class="delta down">▼ 10%</span></td></tr>
+<tr><td>Visitas al perfil</td><td class="num">186</td><td class="num">588</td><td class="num"><span class="delta up">▲ 216%</span></td><td class="num">573</td><td class="num"><span class="delta down">▼ 3%</span></td></tr>
+<tr><td>Nuevos seguidores</td><td class="num">37</td><td class="num">88</td><td class="num"><span class="delta up">▲ 138%</span></td><td class="num">119</td><td class="num"><span class="delta up">▲ 35%</span></td></tr>
+<tr><td>Clics en el enlace</td><td class="num"><span class="nodata">Sin datos</span></td><td class="num">6</td><td class="num">—</td><td class="num">11</td><td class="num"><span class="delta up">▲ 83%</span></td></tr>
+<tr><td>Facebook (página)</td><td class="num" colspan="5" style="text-align:left"><span class="nodata">Actividad mínima (3 seguidores); el trabajo se concentra en Instagram, por eso no la comparamos.</span></td></tr>
+</tbody></table></div>
+<p class="note">* Septiembre = rango 31/08/2026 – 30/09/2026, el período anterior que Meta usa para comparar con octubre. El alcance de septiembre se calculó a partir del porcentaje de variación que muestra Meta (+314,5%), por eso aparece como aproximado.</p>
+<div class="glass chart reveal" style="margin-top:18px"><h3>Visualizaciones diarias · 1 oct – 30 nov</h3><svg viewBox="0 0 1000 260" role="img" aria-label="Visualizaciones diarias de Instagram, octubre y noviembre 2026">
+<line x1="44" x2="990" y1="230.0" y2="230.0" stroke="rgba(255,255,255,.07)"/><text x="36" y="234.0" fill="#979797" font-size="11" text-anchor="end">0</text><line x1="44" x2="990" y1="158.0" y2="158.0" stroke="rgba(255,255,255,.07)"/><text x="36" y="162.0" fill="#979797" font-size="11" text-anchor="end">800</text><line x1="44" x2="990" y1="86.0" y2="86.0" stroke="rgba(255,255,255,.07)"/><text x="36" y="90.0" fill="#979797" font-size="11" text-anchor="end">1.600</text><line x1="44" x2="990" y1="14.0" y2="14.0" stroke="rgba(255,255,255,.07)"/><text x="36" y="18.0" fill="#979797" font-size="11" text-anchor="end">2.400</text><rect x="580.1" y="14" width="236.5" height="216" fill="rgba(230,74,0,.08)"/><text x="698.3" y="28" fill="#E64A00" font-size="11" text-anchor="middle">sin publicaciones en el feed</text><line x1="524.9" x2="524.9" y1="14" y2="230" stroke="rgba(255,255,255,.18)" stroke-dasharray="4 4"/>
+<polygon points="44,230 44.0,228.8 59.8,227.7 75.5,223.8 91.3,218.5 107.1,217.4 122.8,229.7 138.6,229.0 154.4,102.6 170.1,107.4 185.9,198.4 201.7,216.9 217.4,225.3 233.2,228.8 249.0,205.0 264.7,224.6 280.5,171.1 296.3,146.7 312.0,194.8 327.8,206.6 343.6,221.2 359.3,213.4 375.1,136.5 390.9,180.6 406.6,167.4 422.4,178.0 438.2,219.9 453.9,223.4 469.7,75.0 485.5,26.0 501.2,119.6 517.0,107.4 532.8,110.0 548.5,191.7 564.3,79.8 580.1,50.8 595.8,168.3 611.6,195.7 627.4,132.2 643.1,136.0 658.9,219.4 674.7,214.7 690.4,178.7 706.2,212.5 722.0,199.8 737.7,171.6 753.5,101.7 769.3,192.9 785.0,225.3 800.8,229.2 816.6,197.2 832.3,131.6 848.1,160.4 863.9,170.0 879.6,216.8 895.4,169.7 911.2,192.4 926.9,70.1 942.7,181.6 958.5,189.2 974.2,185.7 990.0,217.8 990.0,230" fill="rgba(92,184,62,.12)"/><polyline points="44.0,228.8 59.8,227.7 75.5,223.8 91.3,218.5 107.1,217.4 122.8,229.7 138.6,229.0 154.4,102.6 170.1,107.4 185.9,198.4 201.7,216.9 217.4,225.3 233.2,228.8 249.0,205.0 264.7,224.6 280.5,171.1 296.3,146.7 312.0,194.8 327.8,206.6 343.6,221.2 359.3,213.4 375.1,136.5 390.9,180.6 406.6,167.4 422.4,178.0 438.2,219.9 453.9,223.4 469.7,75.0 485.5,26.0 501.2,119.6 517.0,107.4 532.8,110.0 548.5,191.7 564.3,79.8 580.1,50.8 595.8,168.3 611.6,195.7 627.4,132.2 643.1,136.0 658.9,219.4 674.7,214.7 690.4,178.7 706.2,212.5 722.0,199.8 737.7,171.6 753.5,101.7 769.3,192.9 785.0,225.3 800.8,229.2 816.6,197.2 832.3,131.6 848.1,160.4 863.9,170.0 879.6,216.8 895.4,169.7 911.2,192.4 926.9,70.1 942.7,181.6 958.5,189.2 974.2,185.7 990.0,217.8" fill="none" stroke="#5CB83E" stroke-width="2.2" stroke-linejoin="round"/><circle cx="170.1" cy="107.4" r="4" fill="#5CB83E"/><circle cx="375.1" cy="136.5" r="4" fill="#5CB83E"/><circle cx="469.7" cy="75.0" r="4" fill="#5CB83E"/><circle cx="485.5" cy="26.0" r="4" fill="#5CB83E"/><circle cx="564.3" cy="79.8" r="4" fill="#5CB83E"/><text x="44.0" y="252" fill="#979797" font-size="11" text-anchor="middle">1 oct</text><text x="280.5" y="252" fill="#979797" font-size="11" text-anchor="middle">16 oct</text><text x="532.8" y="252" fill="#979797" font-size="11" text-anchor="middle">1 nov</text><text x="769.3" y="252" fill="#979797" font-size="11" text-anchor="middle">16 nov</text><text x="990.0" y="252" fill="#979797" font-size="11" text-anchor="middle">30 nov</text></svg>
+<div class="legend"><span><i style="background:#5CB83E"></i>Visualizaciones por día (puntos = publicaciones clave)</span><span><i style="background:rgba(230,74,0,.5)"></i>4–19 nov: sin publicaciones en el feed</span></div></div>
+</section><section><div class="eyebrow">04 · Contenido</div><h2>Lo que mejor y peor funcionó</h2>
+<p class="lead">Publicaciones reales del período, medidas en Instagram.</p>
+<div class="grid g2">
+<div class="glass post top reveal"><div class="k">Top · Octubre</div><div class="t">“¿Primera vez en Bambú y no sabes qué pedir?”</div><div class="m">Carrusel · 22/10 · 18:58</div>
+<div class="chips"><span class="chip">2.487 visualizaciones</span><span class="chip">1.024 cuentas</span><span class="chip">116 interacciones</span><span class="chip">12 compartidos</span></div>
+<p class="why">Resuelve una duda concreta antes de la visita. Fue la pieza con más interacciones de los dos meses (11,3 interacciones por cada 100 cuentas alcanzadas) y la gente la envió a otros: es contenido de planificación de salida.</p></div>
+<div class="glass post top reveal"><div class="k">Top · Noviembre</div><div class="t">“POV: viniste solo a almorzar… y te quedaste la tarde”</div><div class="m">Reel · 03/11 · 21:00</div>
+<div class="chips"><span class="chip">2.609 visualizaciones</span><span class="chip">1.398 cuentas</span><span class="chip">83 interacciones</span></div>
+<p class="why">Mayor alcance de los dos meses. El formato POV vende la experiencia completa (comida + naturaleza + tiempo sin prisa), que es justo lo que diferencia a Bambú.</p></div>
+<div class="glass post flop reveal"><div class="k">Más bajo · Octubre</div><div class="t">“Una mesa, diferentes antojos”</div><div class="m">Carrusel · 16/10 · 18:16</div>
+<div class="chips"><span class="chip">1.462 visualizaciones</span><span class="chip">537 cuentas</span><span class="chip">43 interacciones</span><span class="chip">0 compartidos</span></div>
+<p class="why">Mostraba variedad del menú, pero sin una pregunta o situación que la persona sintiera propia. Al día siguiente, la foto “Sal de la rutina” alcanzó un 36% más de cuentas.</p></div>
+<div class="glass post flop reveal"><div class="k">Más bajo · Noviembre</div><div class="t">“Dos sedes, el mismo Bambú”</div><div class="m">Carrusel · 24/11 · 16:11</div>
+<div class="chips"><span class="chip">1.019 visualizaciones</span><span class="chip">42 interacciones</span><span class="chip">3 compartidos</span></div>
+<p class="why">Contenido informativo (dónde estamos) sin un plan o un plato que lo acompañe. Ojo: lleva solo 6 días dentro del rango medido. El reel “¡Diciembre está a la vuelta!” (26/11, 860 visualizaciones) tiene apenas 4 días medidos y no lo consideramos un mal resultado todavía.</p></div>
+</div>
+<div class="reveal" style="margin-top:22px"><h3 style="margin-bottom:12px">Todas las publicaciones del feed</h3><div class="tbl-wrap"><table data-sort><thead><tr><th>Fecha</th><th>Formato</th><th>Publicación</th><th>Tarea en ClickUp</th><th class="num sorted">Visualizaciones</th><th class="num">Alcance</th><th class="num">Interacciones</th><th class="num">Compartidos</th><th class="num">Interacción / alcance</th></tr></thead><tbody><tr><td data-v="Oct09/10">09/10</td><td>Reel</td><td>El aroma de las brasas</td><td>Bucle provocativo al fuego</td><td class="num" data-v="1569">1.569</td><td class="num" data-v="825">825</td><td class="num" data-v="52">52</td><td class="num" data-v="3">3</td><td class="num" data-v="6.30">6,3%</td></tr><tr><td data-v="Oct16/10">16/10</td><td>Carrusel</td><td>Una mesa, diferentes antojos</td><td>Carrusel distintas opciones</td><td class="num" data-v="1462">1.462</td><td class="num" data-v="537">537</td><td class="num" data-v="43">43</td><td class="num" data-v="0">0</td><td class="num" data-v="8.01">8,0%</td></tr><tr><td data-v="Oct17/10">17/10</td><td>Foto</td><td>Hay días en los que el mejor plan es salir de la rutina</td><td>Sal de la rutina</td><td class="num" data-v="1752">1.752</td><td class="num" data-v="733">733</td><td class="num" data-v="51">51</td><td class="num" data-v="2">2</td><td class="num" data-v="6.96">7,0%</td></tr><tr><td data-v="Oct22/10">22/10</td><td>Carrusel</td><td>¿Primera vez en Bambú y no sabes qué pedir?</td><td>Qué probar si vienes por primera vez</td><td class="num" data-v="2487">2.487</td><td class="num" data-v="1024">1.024</td><td class="num" data-v="116">116</td><td class="num" data-v="12">12</td><td class="num" data-v="11.33">11,3%</td></tr><tr><td data-v="Oct28/10">28/10</td><td>Reel</td><td>Sándwich de solomo: ellos lo eligieron</td><td>Armemos el plato</td><td class="num" data-v="1914">1.914</td><td class="num" data-v="1026">1.026</td><td class="num" data-v="106">106</td><td class="num" data-v="2">2</td><td class="num" data-v="10.33">10,3%</td></tr><tr><td data-v="Oct29/10">29/10</td><td>Reel</td><td>Hay fechas que no se pueden celebrar en cualquier sitio</td><td>Celebraciones y espacios para reservar</td><td class="num" data-v="2105">2.105</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td><td class="num" data-v="98">98</td><td class="num" data-v="13">13</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td></tr><tr><td data-v="Oct31/10">31/10</td><td>Reel</td><td>Hay planes que empiezan con un antojo</td><td>La comida / La experiencia</td><td class="num" data-v="1507">1.507</td><td class="num" data-v="775">775</td><td class="num" data-v="50">50</td><td class="num" data-v="2">2</td><td class="num" data-v="6.45">6,5%</td></tr><tr><td data-v="Nov03/11">03/11</td><td>Reel</td><td>POV: viniste solo a almorzar… y te quedaste la tarde</td><td>POV: viniste a almorzar y terminaste pasando la tarde</td><td class="num" data-v="2609">2.609</td><td class="num" data-v="1398">1.398</td><td class="num" data-v="83">83</td><td class="num" data-v="6">6</td><td class="num" data-v="5.94">5,9%</td></tr><tr><td data-v="Nov20/11">20/11</td><td>Reel</td><td>¿Almorzar rico y completo por menos de $8?</td><td>Qué almorzar en Bambú por menos de 8$</td><td class="num" data-v="1217">1.217</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td><td class="num" data-v="73">73</td><td class="num" data-v="8">8</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td></tr><tr><td data-v="Nov24/11">24/11</td><td>Carrusel</td><td>Dos sedes, el mismo Bambú</td><td>Bambú tiene dos casas</td><td class="num" data-v="1019">1.019</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td><td class="num" data-v="42">42</td><td class="num" data-v="3">3</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td></tr><tr><td data-v="Nov26/11">26/11</td><td>Reel</td><td>¡Diciembre está a la vuelta de la esquina!</td><td>Bucle provocativo navideño</td><td class="num" data-v="860">860</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td><td class="num" data-v="38">38</td><td class="num" data-v="2">2</td><td class="num" data-v="-1"><span class="nodata">Sin datos</span></td></tr></tbody></table></div>
+<p class="note">Toca el encabezado de una columna para ordenar. Las publicaciones cruzadas Instagram + Facebook no muestran alcance de Instagram en Meta Business Suite; por eso aparecen “Sin datos”.</p></div></section><section><div class="eyebrow">05 · Patrones</div><h2>Lo que se repite en lo que funciona</h2>
+<div class="grid g3">
+<div class="glass pat reveal"><h3>Contenido que ayuda a decidir</h3><p>“Qué pedir la primera vez”, “Sándwich de solomo: ellos lo eligieron” y “Almorzar por menos de $8” están entre las publicaciones con más interacción. La gente guarda y comparte lo que le resuelve el plan.</p></div>
+<div class="glass pat reveal"><h3>Planes para compartir</h3><p>Las dos piezas más compartidas hablan de ir con otros: celebraciones (13 compartidos) y primera visita (12). Es contenido que se manda por mensaje a quien te acompaña.</p></div>
+<div class="glass pat reveal"><h3>Reels de experiencia, al final de la tarde</h3><p>Los reels que muestran el ambiente (brasas, POV, celebraciones) logran el mayor alcance. 6 de las 7 publicaciones de octubre salieron entre las 15:30 y las 19:00.</p></div>
+</div></section><section><div class="eyebrow">06 · Lecturas del período</div><h2>Lo que nos dicen los números</h2>
+<div class="grid g3">
+<div class="glass ins reveal"><div class="num">38%</div><p>de las visualizaciones de noviembre llegaron en la <b>primera semana</b> (7.572 de 20.080), impulsadas por los reels de finales de octubre y el POV del 3/11.</p></div>
+<div class="glass ins reveal"><div class="num">16 días</div><p>sin publicaciones en el feed entre el 4 y el 19 de noviembre. En esa segunda semana las visualizaciones bajaron a 3.080 (−59% frente a la primera) y las interacciones del mes cayeron 10%.</p></div>
+<div class="glass ins reveal"><div class="num">1,9%</div><p>de las visitas al perfil terminó en clic al enlace de WhatsApp (11 de 573). El perfil atrae visitas; el siguiente paso es convertirlas en reservas.</p></div>
+</div></section><section><div class="eyebrow">07 · Próximo mes</div><h2>Plan de acción para diciembre</h2>
+<p class="lead">Movimientos ordenados por urgencia. Las cifras de impacto son metas de trabajo, no resultados garantizados.</p><div class="stack"><div class="glass act reveal"><span class="urg u1">HOY</span><div><h3>Cerrar el contenido navideño pendiente</h3><p>“Menú navideño” sigue en idea suelta y “Cena navideña” en por diseñar. Diciembre es el mes de más reservas de grupos: hay que tenerlo en grilla esta semana.</p></div><div class="imp"><b>Impacto esperado</b>2 piezas de temporada adicionales publicadas antes del 15/12</div></div><div class="glass act reveal"><span class="urg u1">HOY</span><div><h3>Destrabar las Destacadas</h3><p>En “por revisar” desde el 07/10. El perfil recibe ~580 visitas al mes; Menú, Reservas, Ubicación y Sedes deben estar ordenadas para convertir esa visita.</p></div><div class="imp"><b>Impacto esperado</b>Clics al enlace: de 11 a 25+ en diciembre</div></div><div class="glass act reveal"><span class="urg u2">ESTA SEMANA</span><div><h3>Activar pauta de reservas navideñas</h3><p>La cuenta BAMBU ADS (2200369084226023) no tiene campañas ni método de pago cargado; la cuenta vieja (490529599456104) solo tuvo $1,30 en impulsos pausados en noviembre. Proponer a Gianni una campaña de mensajes a WhatsApp para cenas y eventos de empresa.</p></div><div class="imp"><b>Impacto esperado</b>Objetivo: 40–60 conversaciones con $4/día durante 15 días</div></div><div class="glass act reveal"><span class="urg u2">ESTA SEMANA</span><div><h3>Calendario sin huecos</h3><p>Noviembre tuvo 16 días sin feed (4–19). Programar mínimo 2 piezas por semana en diciembre y dejar fecha límite en cada tarea de ClickUp (hoy casi ninguna la tiene).</p></div><div class="imp"><b>Impacto esperado</b>Recuperar interacciones por encima de 700/mes</div></div><div class="glass act reveal"><span class="urg u3">ESTE MES</span><div><h3>Replicar el formato “guía de decisión”, ahora para Chorros de Milla</h3><p>Es el formato de mejor rendimiento (11,3% de interacción). Aplicarlo a la sede del Zoológico, que Carlos quiere potenciar: “Qué pedir si vienes con niños a Chorros de Milla”.</p></div><div class="imp"><b>Impacto esperado</b>≥ 2.000 visualizaciones y ≥ 10 compartidos por pieza</div></div><div class="glass act reveal"><span class="urg u3">ESTE MES</span><div><h3>Mejorar la llamada a la acción del perfil</h3><p>wa.link con mensaje de reserva predeterminado y una línea en la biografía que invite a reservar para diciembre.</p></div><div class="imp"><b>Impacto esperado</b>Tasa visita → clic: de 1,9% a 4%</div></div></div></section><section><div class="eyebrow">08 · Solo equipo</div><h2>Notas internas, riesgos y fuentes</h2><div class="stack">
+<div class="glass alert reveal"><b>Pauta:</b> en Meta Ads no hubo inversión real en oct–nov. Cuenta 490529599456104 (portafolio rest_bambu): 2 impulsos de publicación pausados, $1,30 en noviembre (214 + 431 cuentas alcanzadas, 2 clics al enlace). Cuenta BAMBU ADS 2200369084226023: sin campañas en el período y sin método de pago. Todo el crecimiento del informe es orgánico: es un buen argumento para venderle a Gianni una prueba pagada en diciembre.</div>
+<div class="glass alert reveal"><b>Interacciones a la baja:</b> −10% en noviembre con 3 piezas menos en el feed (4 vs. 7). El promedio por publicación también bajó: de 1.828 visualizaciones y 74 interacciones (oct) a 1.426 y 59 (nov). La causa principal es la cadencia, no el formato.</div>
+<div class="glass alert reveal"><b>Dependencia de historias:</b> en octubre el feed explicó el 79% de las visualizaciones (12.796 de 16.204); en noviembre solo el 28% (5.705 de 20.080). Noviembre se sostuvo con historias y con el arrastre de los reels de fin de octubre. Si bajan las historias en diciembre, las visualizaciones caen.</div>
+<div class="glass alert reveal"><b>ClickUp:</b> casi ninguna tarea de Bambú tiene fecha límite, y “Dime con quién vienes” (límite 20/11) se publicó en diciembre. Cargar fecha a cada pieza para que el cumplimiento mensual se pueda medir sin reconstruirlo desde Instagram.</div>
+<div class="glass ok reveal"><b>A favor:</b> de septiembre a noviembre las visualizaciones se multiplicaron por 9,4 (2.144 → 20.080) y los nuevos seguidores por 3,2 (37 → 119) sin inversión. Desde noviembre también se busca potenciar la sede de Chorros de Milla: seguir equilibrando ambas sedes en el calendario de diciembre.</div>
+<div class="glass ok reveal"><b>Fuentes y rangos:</b> Meta Business Suite › Estadísticas › Resultados y › Contenido (Instagram, asset 1358409397362473), leído vía Chrome el 07/12/2026 con rangos personalizados 01/10–31/10 (vs. 31/08–30/09) y 01/11–30/11. Seguidores totales: perfil de Instagram, 07/12/2026 (1.621). Gestión: ClickUp › BAMBU BISTRO › PRODUCCIÓN. Pauta: Meta Ads API (cuenta 490529599456104) y Administrador de anuncios (cuenta 2200369084226023). Las métricas por publicación son acumuladas hasta el 07/12 dentro del rango de cada mes. El número de historias publicadas no se registró y no se reporta.</div>
+</div></section><footer><div class="sum">Octubre y noviembre: 11 publicaciones en el feed, 36.284 visualizaciones y 207 nuevos seguidores, todo orgánico. Diciembre: constancia, reservas navideñas y primera prueba con anuncios.</div>
+<div>Nexo Agencia Creativa · Informe de gestión y rendimiento · Bambú Bistro · Octubre y Noviembre 2026</div></footer></div>
+<script>
+(function(){
+  function safe(fn){try{fn()}catch(e){}}
+  function counters(){document.querySelectorAll('[data-count]').forEach(function(el){
+    var end=parseFloat(el.getAttribute('data-count')),dec=parseInt(el.getAttribute('data-dec')||'0'),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';
+    var t0=null,d=1200;function fmt(v){var s=v.toFixed(dec);var p=s.split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return pre+p.join(',')+suf}
+    function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/d);k=1-Math.pow(1-k,3);el.textContent=fmt(end*k);if(k<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);});}
+  function bars(){document.querySelectorAll('.bar .b').forEach(function(b){b.style.height=b.getAttribute('data-h')+'%'})}
+  function reveals(){var els=document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},1500);}
+  function progress(){var p=document.getElementById('progress');window.addEventListener('scroll',function(){var h=document.documentElement;var v=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;p.style.width=(v||0)+'%'},{passive:true})}
+  function sortable(){document.querySelectorAll('table[data-sort]').forEach(function(tb){
+    tb.querySelectorAll('th').forEach(function(th,ix){th.addEventListener('click',function(){
+      var rows=Array.prototype.slice.call(tb.tBodies[0].rows);
+      rows.sort(function(a,b){var x=a.cells[ix].getAttribute('data-v')||a.cells[ix].textContent,y=b.cells[ix].getAttribute('data-v')||b.cells[ix].textContent;
+        var nx=parseFloat(x),ny=parseFloat(y);if(!isNaN(nx)&&!isNaN(ny))return ny-nx;return x.localeCompare(y)});
+      rows.forEach(function(r){tb.tBodies[0].appendChild(r)});
+      tb.querySelectorAll('th').forEach(function(h){h.classList.remove('sorted')});th.classList.add('sorted');});});});}
+  function init(){safe(counters);safe(bars);safe(reveals);safe(progress);safe(sortable)}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init)}else{init()}
+})();
+</script>
+<script>
+(function(){
+  try {
+    if (!document.querySelector('link[rel*="icon"]')) {
+      var fav = document.createElement('link');
+      fav.rel = 'icon';
+      fav.type = 'image/svg+xml';
+      fav.href = 'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22540%20610%201300%201160%22%3E%3Cg%20transform%3D%22translate(0%2C2364)%20scale(1%2C-1)%22%3E%3Cpath%20fill%3D%22%235CB83E%22%20d%3D%22M1266%201638%20c-67%20-59%20-123%20-108%20-123%20-108%200%20-1%20129%20-214%20131%20-216%201%20-1%202%204%2018%2065%20l17%2064%20116%200%20115%200%200%20-3%20c-1%20-1%20-43%20-157%20-94%20-347%20-51%20-189%20-93%20-344%20-93%20-345%200%200%2051%200%20114%200%20l113%201%2014%2051%20c8%2028%2051%20188%2096%20355%20109%20402%20124%20459%20124%20460%200%201%20-62%201%20-229%201%20-218%200%20-229%200%20-229%202%201%202%2034%20127%2034%20128%200%201%20-17%20-13%20-124%20-108z%20M759%201528%20c-147%20-548%20-209%20-778%20-209%20-779%200%20-1%2073%20-1%20229%20-1%20125%200%20228%200%20228%200%200%200%20-8%20-30%20-17%20-65%20-9%20-35%20-17%20-65%20-16%20-65%200%200%201%201%203%202%201%202%2056%2050%20122%20107%2066%2058%20120%20106%20120%20106%201%201%20-18%2034%20-63%20108%20-75%20123%20-67%20110%20-67%20109%20-1%200%20-9%20-29%20-18%20-65%20l-17%20-64%20-115%200%20-115%200%200%203%20c1%202%20184%20687%20186%20690%200%202%20-6%202%20-114%202%20l-114%200%20-23%20-88z%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fsvg%3E';
+      document.head.appendChild(fav);
+    }
+  } catch(e) {}
+  try {
+    var metaTipo = document.querySelector('meta[name="nexo-informe"]');
+    var metaCliente = document.querySelector('meta[name="nexo-cliente"]');
+    var metaPeriodo = document.querySelector('meta[name="nexo-periodo"]');
+
+    var tipo = metaTipo ? (metaTipo.getAttribute('content') || '').trim().toLowerCase() : '';
+    var cliente = metaCliente ? (metaCliente.getAttribute('content') || '').trim() : '';
+    var periodo = metaPeriodo ? (metaPeriodo.getAttribute('content') || '').trim() : '';
+
+    if (!tipo) {
+      var p = window.location.pathname.toLowerCase();
+      if (p.indexOf('meta-ads') !== -1) tipo = 'meta-ads';
+      else if (p.indexOf('gestion') !== -1) tipo = 'gestion';
+      else tipo = 'gestion';
+    }
+
+    var filename = window.location.pathname.split('/').pop() || '';
+    var docId = filename.replace(/\.html$/i, '');
+    if (!docId) return;
+
+    var apiKey = "AIzaSyAsH9TxW0ld2aNQejJw6xxZW7fpZiw212Q";
+    var projectId = "nexo-tableros-app";
+    var baseDocUrl = "https://firestore.googleapis.com/v1/projects/" + encodeURIComponent(projectId) +
+      "/databases/(default)/documents/informes/" + encodeURIComponent(docId);
+
+    fetch(baseDocUrl + "?key=" + encodeURIComponent(apiKey))
+      .then(function(res){
+        if (res.status === 404) {
+          var nowIso = new Date().toISOString();
+          var pageUrl = window.location.href.split('?')[0].split('#')[0];
+          var payload = {
+            fields: {
+              id: { stringValue: docId },
+              tipo: { stringValue: tipo },
+              cliente: { stringValue: cliente },
+              periodo: { stringValue: periodo },
+              url: { stringValue: pageUrl },
+              registrado: { stringValue: nowIso }
+            }
+          };
+
+          var createUrl = "https://firestore.googleapis.com/v1/projects/" + encodeURIComponent(projectId) +
+            "/databases/(default)/documents/informes?documentId=" + encodeURIComponent(docId) +
+            "&key=" + encodeURIComponent(apiKey);
+
+          return fetch(createUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+        }
+      })
+      .catch(function(){
+        // Silencioso: el cliente nunca debe ver errores
+      });
+  } catch(e) {
+    // Silencioso
+  }
+})();
+</script>
+
+</body></html>

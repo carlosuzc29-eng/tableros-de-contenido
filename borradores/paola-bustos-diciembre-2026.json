@@ -21,7 +21,16 @@
       "copy": "Este diciembre te regalo algo mejor que chocolates: 6 retos de movimiento para hacer en casa. 🎄\n\nAbre una puerta cada día y hazla conmigo. Son segundos, y tu cuerpo lo nota.\n\nMoverte bien es la mejor forma de cuidarte.\n\nGuárdalo, haz una puerta cada día y cuéntame en los comentarios cuántas llevas. 💪",
       "hashtags": "",
       "referencias": [],
-      "clickupId": "17tjyy3p29h"
+      "clickupId": "17tjyy3p29h",
+      "id": "c1",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "57ad83428abfe90407b7a66f747184c7971d06d0",
+        "copy": "a51c34eef0c268300303922f4217720ce9f92b80",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -33,7 +42,16 @@
       "copy": "Querido Santa: este año mi lista no tiene regalos, tiene pedidos para mis pacientes. 🎅\n\nQue no abandonen los ejercicios en vacaciones.\nQue no carguen solos el arbolito.\nQue calienten antes de la caimanera del 25.\n\nEtiqueta a quien necesita leer esta lista. 🎄",
       "hashtags": "",
       "referencias": [],
-      "clickupId": "17tjyy3p29k"
+      "clickupId": "17tjyy3p29k",
+      "id": "c2",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "0f3101372a0b13f58503303459a20aed38a03902",
+        "copy": "c638bb6c23e7e62eb5d90f49055fd2b892e0a194",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -45,7 +63,16 @@
       "copy": "Si tu cuerpo hablara este diciembre, tendría varias quejas. 😅\n\nLa rodilla, por la gaita sin calentar.\nLa espalda, por la tarde amarrando hallacas.\nEl cuello, por las horas de viaje a casa de la abuela.\n\nCalienta antes de bailar, párate a estirar y haz pausas en el viaje.\n\nEtiqueta a quien le va a doler la espalda este diciembre. 🎄",
       "hashtags": "",
       "referencias": [],
-      "clickupId": "17tjyy3p29j"
+      "clickupId": "17tjyy3p29j",
+      "id": "c3",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "1d1b376ea727b3907b400403f7f1d70af8678700",
+        "copy": "a224c8929feadbe4b54f10df8660dd2bd9bdfbed",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -57,7 +84,16 @@
       "copy": "Si eres mi paciente, ya sabes que “una más” nunca es una más. 😅\n\nGracias por un año de audios de los lunes, de contarme todo antes de empezar y de recibirme con cafecito. ☕\n\nSi eres mi paciente, comenta cuál te faltó. 👇",
       "hashtags": "",
       "referencias": [],
-      "clickupId": "17tjyy3p29m"
+      "clickupId": "17tjyy3p29m",
+      "id": "c4",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "8c4883947ad9646b38964c425b9c77ceab37384f",
+        "copy": "ef18ea7a1459e5bd0cae84d7a713e433447890ab",
+        "version": 1
+      }
     },
     {
       "formato": "Reel",
@@ -69,7 +105,23 @@
       "copy": "Mis 12 uvas de este año van por ustedes. 🍇\n\nQue calienten antes de entrenar, que el papá salga a caminar, que me escriban antes de que duela… y que 2027 sea un año para moverse bien.\n\nGracias por este año. 💚\n\nComenta tu deseo para 2027. 👇",
       "hashtags": "",
       "referencias": [],
-      "clickupId": "17tjyy3p29n"
+      "clickupId": "17tjyy3p29n",
+      "id": "c5",
+      "estado": "pendiente",
+      "version": 1,
+      "comentario": "",
+      "_sync": {
+        "guion": "ab6d284bec5e0865ca65806ed01ef416e53c7b06",
+        "copy": "a50b729b3811b7301116a91f4cf515b4496f4196",
+        "version": 1
+      }
     }
-  ]
+  ],
+  "archivo": "paola-bustos-4d50fe.html",
+  "url": "https://carlosuzc29-eng.github.io/tableros-de-contenido/paola-bustos-4d50fe.html",
+  "revision": {
+    "revisadoPor": "",
+    "fecha": ""
+  },
+  "resetAt": 1796864813099
 }
